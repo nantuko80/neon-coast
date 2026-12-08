@@ -1,0 +1,333 @@
+{
+ "notas": [
+  "35 linhas em três grupos; a lista só aparece no jogo depois de acabar a história, e nada é perdível.",
+  "Pesos da GTABase (estimativa); a história vale metade."
+ ],
+ "fontes": [
+  {
+   "title": "Stealthy Gaming — 35 requisitos (pesos GTABase)",
+   "url": "https://stealthygaming.com/?p=38675"
+  },
+  {
+   "title": "AlcastHQ — 100% guide",
+   "url": "https://alcasthq.com/?p=87576"
+  }
+ ],
+ "linhas": [
+  {
+   "id": "c01",
+   "grupo": "História e tarefas",
+   "jogo": "Story Completion",
+   "nome": "Acabar a história",
+   "meta": 1,
+   "peso": 50,
+   "auto": "auto:story"
+  },
+  {
+   "id": "c02",
+   "grupo": "História e tarefas",
+   "jogo": "Optional Tasks Completed",
+   "nome": "Tarefas opcionais",
+   "meta": 100,
+   "peso": 6,
+   "auto": null
+  },
+  {
+   "id": "c03",
+   "grupo": "História e tarefas",
+   "jogo": "Gang Operations Cleared",
+   "nome": "Operações de gangs",
+   "meta": 39,
+   "peso": 3,
+   "auto": "auto:gangs"
+  },
+  {
+   "id": "c04",
+   "grupo": "História e tarefas",
+   "jogo": "Bank Jobs Fully Completed",
+   "nome": "Bancos (pequenos + grandes)",
+   "meta": 22,
+   "peso": 2,
+   "auto": "auto:bancos+cofres"
+  },
+  {
+   "id": "c05",
+   "grupo": "História e tarefas",
+   "jogo": "Payday Loan Jobs Fully Completed",
+   "nome": "Payday Loans",
+   "meta": 7,
+   "peso": 2,
+   "auto": "auto:payday"
+  },
+  {
+   "id": "c06",
+   "grupo": "História e tarefas",
+   "jogo": "Smash 'N' Grabs Fully Completed",
+   "nome": "Penhores + joalharias",
+   "meta": 34,
+   "peso": 2,
+   "auto": "auto:penhores+joalharias"
+  },
+  {
+   "id": "c07",
+   "grupo": "História e tarefas",
+   "jogo": "Stick Ups Fully Completed",
+   "nome": "Assaltos a lojas (de 91)",
+   "meta": 50,
+   "peso": 2,
+   "auto": null
+  },
+  {
+   "id": "c08",
+   "grupo": "História e tarefas",
+   "jogo": "Narcotics Fenced",
+   "nome": "Droga vendida ($)",
+   "meta": 100000,
+   "peso": 2,
+   "auto": "money"
+  },
+  {
+   "id": "c09",
+   "grupo": "História e tarefas",
+   "jogo": "Jewelry Fenced",
+   "nome": "Joias vendidas ($)",
+   "meta": 100000,
+   "peso": 2,
+   "auto": "money"
+  },
+  {
+   "id": "c10",
+   "grupo": "História e tarefas",
+   "jogo": "Marked Bills Fenced",
+   "nome": "Notas marcadas vendidas ($)",
+   "meta": 250000,
+   "peso": 2,
+   "auto": "money"
+  },
+  {
+   "id": "c11",
+   "grupo": "História e tarefas",
+   "jogo": "Vaults Hit",
+   "nome": "Cofres de bancos",
+   "meta": 8,
+   "peso": 2,
+   "auto": "auto:cofres"
+  },
+  {
+   "id": "c12",
+   "grupo": "História e tarefas",
+   "jogo": "Vehicles Fenced",
+   "nome": "Veículos vendidos ($)",
+   "meta": 200000,
+   "peso": 2,
+   "auto": "money"
+  },
+  {
+   "id": "c13",
+   "grupo": "Exploração e atividades",
+   "jogo": "Kenton Sets Completed",
+   "nome": "Coleções do Kenton (de 7)",
+   "meta": 5,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c14",
+   "grupo": "Exploração e atividades",
+   "jogo": "Collectible Card Sets Found",
+   "nome": "Coleções de cartas (de 18)",
+   "meta": 15,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c15",
+   "grupo": "Exploração e atividades",
+   "jogo": "WAiNK Locations Scanned",
+   "nome": "Locais WAiNK digitalizados",
+   "meta": 100,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c16",
+   "grupo": "Exploração e atividades",
+   "jogo": "Underwater Discoveries Found",
+   "nome": "Descobertas subaquáticas",
+   "meta": 33,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c17",
+   "grupo": "Exploração e atividades",
+   "jogo": "Magazines, Books & Comics Found",
+   "nome": "Revistas, livros e BD (de 34)",
+   "meta": 30,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c18",
+   "grupo": "Exploração e atividades",
+   "jogo": "Meditation Spots Completed",
+   "nome": "Pontos de meditação (de 18)",
+   "meta": 15,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c19",
+   "grupo": "Exploração e atividades",
+   "jogo": "Cocaine Flamingos Destroyed",
+   "nome": "Flamingos de cocaína (de 125)",
+   "meta": 100,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c20",
+   "grupo": "Exploração e atividades",
+   "jogo": "Unique Playlists Completed",
+   "nome": "Playlists únicas",
+   "meta": 2,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c21",
+   "grupo": "Exploração e atividades",
+   "jogo": "Discovered Styles",
+   "nome": "Estilos descobertos (de 79)",
+   "meta": 70,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c22",
+   "grupo": "Exploração e atividades",
+   "jogo": "Unique Races Won",
+   "nome": "Corridas ganhas (de 40)",
+   "meta": 30,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c23",
+   "grupo": "Exploração e atividades",
+   "jogo": "Race Challenge Gold Medals",
+   "nome": "Ouro em desafios de corrida (de 13)",
+   "meta": 10,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c24",
+   "grupo": "Exploração e atividades",
+   "jogo": "Shooting Range Gold Medals",
+   "nome": "Ouro na carreira de tiro",
+   "meta": 42,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c25",
+   "grupo": "Exploração e atividades",
+   "jogo": "Video Games Played",
+   "nome": "Videojogos jogados",
+   "meta": 4,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c26",
+   "grupo": "Exploração e atividades",
+   "jogo": "Pool Opponents Defeated",
+   "nome": "Adversários de bilhar (de 7)",
+   "meta": 5,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c27",
+   "grupo": "Exploração e atividades",
+   "jogo": "Mini Golf Locations Played",
+   "nome": "Mini golfe (de 3)",
+   "meta": 2,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c28",
+   "grupo": "Exploração e atividades",
+   "jogo": "Basketball Hoops",
+   "nome": "Cestos de basquetebol (de 100)",
+   "meta": 90,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c29",
+   "grupo": "Exploração e atividades",
+   "jogo": "Drone Time Trials Completed",
+   "nome": "Contrarrelógios de drone",
+   "meta": 42,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c30",
+   "grupo": "Exploração e atividades",
+   "jogo": "Stunts Completed",
+   "nome": "Acrobacias (de 397)",
+   "meta": 300,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c31",
+   "grupo": "Exploração e atividades",
+   "jogo": "Challenges Completed",
+   "nome": "Desafios (de 80)",
+   "meta": 70,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c32",
+   "grupo": "Exploração e atividades",
+   "jogo": "Bret's Target Decks",
+   "nome": "Baralhos de alvos do Bret",
+   "meta": 15,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c33",
+   "grupo": "Descoberta",
+   "jogo": "Base Model Vehicles Scanned",
+   "nome": "Veículos digitalizados (de 277)",
+   "meta": 200,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c34",
+   "grupo": "Descoberta",
+   "jogo": "Standard Issue Weapons Found",
+   "nome": "Armas encontradas (de 66)",
+   "meta": 50,
+   "peso": 1,
+   "auto": null
+  },
+  {
+   "id": "c35",
+   "grupo": "Descoberta",
+   "jogo": "Animals Studied",
+   "nome": "Animais estudados (de 255)",
+   "meta": 100,
+   "peso": 1,
+   "auto": null
+  }
+ ]
+}

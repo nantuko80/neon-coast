@@ -1,0 +1,1131 @@
+{
+ "jogo": "Grand Theft Auto VI",
+ "versao": "1.0",
+ "atualizado": "2026-12-08",
+ "notas": [
+  "Montado a partir dos guias ligados em cada categoria; valores são os do cartão do mapa citados pelos guias.",
+  "Os cofres de bancos e lojas mudam de código a cada assalto; os códigos das operações de gangs vêm de um guia e podem variar."
+ ],
+ "categorias": [
+  {
+   "id": "stickups",
+   "nome": "Lojas (Stick Ups)",
+   "quantidade": "72 segundo uma fonte; outras divergem",
+   "desbloqueio": "Desde o início",
+   "completa": "Tirar o dinheiro da caixa registadora",
+   "cem": "As fontes não concordam: a GTABase pede 50 diferentes, a PowerPyx diz que não contam",
+   "pagamento": "Dinheiro vivo (pouco)",
+   "trofeu": "Retail Therapy: 3 lojas seguidas com o parceiro sem perder o nível de procurado",
+   "dicas": [
+    "Aponta a arma e o empregado esvazia a caixa, ou derruba-o e tira tu.",
+    "Com os dois personagens, a segurança costuma desistir e ninguém chama a polícia.",
+    "Muda de roupa a seguir: a polícia partilha a tua descrição.",
+    "Assaltar a mesma loja antes de reabastecer dá menos."
+   ],
+   "fontes": [
+    {
+     "title": "MetaForge — Robberies & heists",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    },
+    {
+     "title": "GameLeap — Robberies guide",
+     "url": "https://www.gameleap.com/articles/gta-6-robberies-bank-jobs"
+    },
+    {
+     "title": "EGW — All GTA 6 robberies",
+     "url": "https://egw.news/gaming/news/38790/all-gta-6-robberies-every-target-type-and-what-it--Ekomdp6J-"
+    }
+   ],
+   "locais": []
+  },
+  {
+   "id": "penhores",
+   "nome": "Casas de penhores",
+   "quantidade": 15,
+   "desbloqueio": "Capítulo 2, depois de Coffee Break",
+   "completa": "Partir as vitrinas e abrir o cofre da sala dos fundos",
+   "cem": "Smash 'n' Grabs: 34 dos 35 (penhores + joalharias)",
+   "pagamento": "Joias para vender a um receptador; $1,000 a $12,000",
+   "dicas": [
+    "Sem o cofre dos fundos o assalto pode não contar.",
+    "Usa o Focus para encontrar pistas do código do cofre.",
+    "Vende as joias ao Dunk (Cap. 2) ou ao Yasmani (Cap. 3), que paga mais."
+   ],
+   "fontes": [
+    {
+     "title": "TheClick — Smash and Grab (35)",
+     "url": "https://www.theclick.gg/?p=120541"
+    },
+    {
+     "title": "MetaForge — Robberies & heists",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    }
+   ],
+   "locais": [
+    {
+     "id": "p-timeless-peculiars",
+     "nome": "Timeless Peculiars",
+     "zona": "Watson Bay",
+     "condado": "Mariana",
+     "take": "$4.5k–12k"
+    },
+    {
+     "id": "p-hamlet-pawn",
+     "nome": "Hamlet Pawn",
+     "zona": "Hamlet",
+     "condado": "Vice-Dale",
+     "take": "$4.5k–12k"
+    },
+    {
+     "id": "p-joyeria-empenos",
+     "nome": "Joyeria Empenos",
+     "zona": "Southside",
+     "condado": "Vice-Dale",
+     "take": "$4.5k–12k"
+    },
+    {
+     "id": "p-ernesto-s-pawn",
+     "nome": "Ernesto's Pawn",
+     "zona": "Southside",
+     "condado": "Vice-Dale",
+     "take": "$4.5k–12k"
+    },
+    {
+     "id": "p-pawn-city",
+     "nome": "Pawn City",
+     "zona": "Salton",
+     "condado": "Vice-Dale",
+     "take": "$1k–10k"
+    },
+    {
+     "id": "p-fast-cash",
+     "nome": "Fast Cash",
+     "zona": "Little Cuba",
+     "condado": "Vice-Dale",
+     "take": "$1k–10k"
+    },
+    {
+     "id": "p-dorado-pawn-shop",
+     "nome": "Dorado Pawn Shop",
+     "zona": "Rockridge",
+     "condado": "Vice-Dale",
+     "take": "$4.5k–12k"
+    },
+    {
+     "id": "p-white-sands-jewelry-pawn",
+     "nome": "White Sands Jewelry Pawn",
+     "zona": "Rockridge",
+     "condado": "Vice-Dale",
+     "take": "$4.5k–12k"
+    },
+    {
+     "id": "p-down-town-pawn",
+     "nome": "Down Town Pawn",
+     "zona": "Crosstown / Rockridge",
+     "condado": "Vice-Dale",
+     "take": "$1k–10k"
+    },
+    {
+     "id": "p-vice-city-pawn",
+     "nome": "Vice City Pawn",
+     "zona": "Crosstown",
+     "condado": "Vice-Dale",
+     "take": "$4.5k–12k"
+    },
+    {
+     "id": "p-pawn-stash",
+     "nome": "Pawn Stash",
+     "zona": "La Perle",
+     "condado": "Vice-Dale",
+     "take": "$4.5k–12k"
+    },
+    {
+     "id": "p-casa-de-empeno",
+     "nome": "Casa De Empeno",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$4.5k–12k"
+    },
+    {
+     "id": "p-buck-s-jewelry-pawn",
+     "nome": "Buck's Jewelry & Pawn",
+     "zona": "Port Gellhorn",
+     "condado": "Kelly",
+     "take": "$1k–10k"
+    },
+    {
+     "id": "p-avery-pawn",
+     "nome": "Avery Pawn",
+     "zona": "Port Gellhorn",
+     "condado": "Kelly",
+     "take": "$1k–10k",
+     "notas": "Código do cofre encontra-se durante o assalto (não é fixo)"
+    },
+    {
+     "id": "p-florence-co",
+     "nome": "Florence & Co.",
+     "zona": "Ambrosia",
+     "condado": "Kelly",
+     "take": "$4.5k–12k"
+    }
+   ]
+  },
+  {
+   "id": "joalharias",
+   "nome": "Joalharias",
+   "quantidade": 20,
+   "desbloqueio": "Capítulo 3, depois de Yasmani's Jewelry Jobs",
+   "completa": "Partir as vitrinas e abrir o cofre da sala dos fundos",
+   "cem": "Smash 'n' Grabs: 34 dos 35 (penhores + joalharias)",
+   "pagamento": "Joias; até $25,000 nas melhores de Vice City",
+   "trofeu": "Sneakthief: assaltar uma joalharia sem seres detetado",
+   "dicas": [
+    "Destrói as gravações na sala dos fundos e desliga o alarme.",
+    "A Snap Gun abre portas com alarme em silêncio.",
+    "Decor District e Ocean Beach concentram as que pagam mais.",
+    "Vende ao Yasmani, em Little Cuba."
+   ],
+   "fontes": [
+    {
+     "title": "TheClick — Smash and Grab (35)",
+     "url": "https://www.theclick.gg/?p=120541"
+    },
+    {
+     "title": "MetaForge — Robberies & heists",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    },
+    {
+     "title": "GameLeap — Robberies guide",
+     "url": "https://www.gameleap.com/articles/gta-6-robberies-bank-jobs"
+    }
+   ],
+   "locais": [
+    {
+     "id": "j-the-siren-s-chest",
+     "nome": "The Siren's Chest",
+     "zona": "Key Lento",
+     "condado": "Mariana",
+     "take": "$1k–10k"
+    },
+    {
+     "id": "j-victoria-lee-jeweler",
+     "nome": "Victoria Lee Jeweler",
+     "zona": "Capri",
+     "condado": "Mariana",
+     "take": "$9k–20k"
+    },
+    {
+     "id": "j-donovan-banks-co",
+     "nome": "Donovan Banks & Co.",
+     "zona": "Peacock Bay",
+     "condado": "Vice-Dale",
+     "take": "$14k–25k"
+    },
+    {
+     "id": "j-plush",
+     "nome": "Plush",
+     "zona": "Tequesta",
+     "condado": "Vice-Dale",
+     "take": "$9k–20k"
+    },
+    {
+     "id": "j-icegem-diamonds-watches",
+     "nome": "Icegem Diamonds & Watches",
+     "zona": "Downtown",
+     "condado": "Vice-Dale",
+     "take": "$14k–25k"
+    },
+    {
+     "id": "j-richardson-jewelry-diamonds",
+     "nome": "Richardson Jewelry & Diamonds",
+     "zona": "Downtown",
+     "condado": "Vice-Dale",
+     "take": "$4.5k–12k",
+     "notas": "Entrada traseira útil; controlos de segurança no escritório dos fundos"
+    },
+    {
+     "id": "j-all-that-glitters",
+     "nome": "All That Glitters",
+     "zona": "Downtown",
+     "condado": "Vice-Dale",
+     "take": "$9k–20k"
+    },
+    {
+     "id": "j-peacock",
+     "nome": "Peacock",
+     "zona": "Downtown",
+     "condado": "Vice-Dale",
+     "take": "$9k–20k"
+    },
+    {
+     "id": "j-the-jewelry-place",
+     "nome": "The Jewelry Place",
+     "zona": "Balsero",
+     "condado": "Vice-Dale",
+     "take": "$1k–10k"
+    },
+    {
+     "id": "j-crown-jewels",
+     "nome": "Crown Jewels",
+     "zona": "Balsero",
+     "condado": "Vice-Dale",
+     "take": "$1k–10k"
+    },
+    {
+     "id": "j-blanc-giroux",
+     "nome": "Blanc & Giroux",
+     "zona": "Decor District",
+     "condado": "Vice-Dale",
+     "take": "$14k–25k"
+    },
+    {
+     "id": "j-roval-jewelry",
+     "nome": "Roval Jewelry",
+     "zona": "Decor District",
+     "condado": "Vice-Dale",
+     "take": "$14k–25k"
+    },
+    {
+     "id": "j-covgari",
+     "nome": "Covgari",
+     "zona": "Decor District",
+     "condado": "Vice-Dale",
+     "take": "$14k–25k"
+    },
+    {
+     "id": "j-akoya-jewelers",
+     "nome": "Akoya Jewelers",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$14k–25k"
+    },
+    {
+     "id": "j-marshal-s",
+     "nome": "Marshal's",
+     "zona": "Washington Beach",
+     "condado": "Vice-Dale",
+     "take": "$9k–20k"
+    },
+    {
+     "id": "j-rococo-rich",
+     "nome": "Rococo Rich",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$14k–25k"
+    },
+    {
+     "id": "j-legendary-custom-jewelry",
+     "nome": "Legendary Custom Jewelry",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$14k–25k"
+    },
+    {
+     "id": "j-brilliant-cuts",
+     "nome": "Brilliant Cuts",
+     "zona": "Belville",
+     "condado": "Leonard",
+     "take": "$9k–20k"
+    },
+    {
+     "id": "j-skala",
+     "nome": "Skala",
+     "zona": "Waning Sands",
+     "condado": "Leonard",
+     "take": "$14k–25k"
+    },
+    {
+     "id": "j-kowalski",
+     "nome": "Kowalski",
+     "zona": "Waning Sands",
+     "condado": "Leonard",
+     "take": "$14k–25k"
+    }
+   ]
+  },
+  {
+   "id": "payday",
+   "nome": "Payday Loans",
+   "quantidade": 7,
+   "desbloqueio": "Capítulo 3, depois de Credit Check",
+   "completa": "Dinheiro do balcão e cofre da sala dos fundos",
+   "cem": "Todas as 7",
+   "pagamento": "Notas marcadas (precisas do Dye Pack Jammer para vender)",
+   "dicas": [
+    "Fazer 2 Payday Loans dos trabalhos do Yasmani abre a venda de dicas de carrinhas blindadas.",
+    "Se fores apanhado com o saque, perde-lo: vende assim que a pressão baixar."
+   ],
+   "fontes": [
+    {
+     "title": "TheClick — Payday Loans (7)",
+     "url": "https://www.theclick.gg/?p=120536"
+    },
+    {
+     "title": "MetaForge — Robberies & heists",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    }
+   ],
+   "locais": [
+    {
+     "id": "pd-quick-buck-hamlet",
+     "nome": "Quick Buck – Hamlet",
+     "zona": "Hamlet",
+     "condado": "Vice-Dale",
+     "take": "$5k–15k",
+     "seguranca": "Média"
+    },
+    {
+     "id": "pd-payline-loans-247",
+     "nome": "Payline Loans 247",
+     "zona": "Hamlet",
+     "condado": "Vice-Dale",
+     "take": "$5k–15k",
+     "seguranca": "Média"
+    },
+    {
+     "id": "pd-payday-loans-store-southside",
+     "nome": "Payday Loans Store – Southside",
+     "zona": "Southside",
+     "condado": "Vice-Dale",
+     "take": "$5k–15k",
+     "seguranca": "Média"
+    },
+    {
+     "id": "pd-payday-loans-store-little-cuba",
+     "nome": "Payday Loans Store – Little Cuba",
+     "zona": "Little Cuba",
+     "condado": "Vice-Dale",
+     "take": "$15k–25k",
+     "seguranca": "Alta"
+    },
+    {
+     "id": "pd-payday-loans-store-rockridge",
+     "nome": "Payday Loans Store – Rockridge",
+     "zona": "Rockridge",
+     "condado": "Vice-Dale",
+     "take": "$5k–15k",
+     "seguranca": "Média"
+    },
+    {
+     "id": "pd-quick-buck-la-perle",
+     "nome": "Quick Buck – La Perle",
+     "zona": "La Perle",
+     "condado": "Vice-Dale",
+     "take": "$5k–15k",
+     "seguranca": "Média"
+    },
+    {
+     "id": "pd-cash-flow",
+     "nome": "Cash Flow",
+     "zona": "Port Gellhorn",
+     "condado": "Kelly",
+     "take": "$2k–10k",
+     "seguranca": "Média"
+    }
+   ]
+  },
+  {
+   "id": "bancos",
+   "nome": "Bancos pequenos",
+   "quantidade": 14,
+   "desbloqueio": "Capítulo 3, depois de Credit Check",
+   "completa": "Gaveta do caixa e cofre",
+   "cem": "Todos os bancos (22, contando os grandes)",
+   "pagamento": "Notas marcadas; a maioria $5,000 a $20,000, os três melhores até $45,000",
+   "dicas": [
+    "Os três melhores: Lombank Bayside, Lombank Ocean Beach (pequeno) e Druthers State Bank.",
+    "Ameaça os guardas primeiro; se dispararem, tiro na perna.",
+    "O código do cofre muda a cada assalto: pede-o ao caixa ou usa uma sticky bomb."
+   ],
+   "fontes": [
+    {
+     "title": "PowerPyx — Bank Jobs",
+     "url": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "title": "MetaForge — Robberies & heists",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    },
+    {
+     "title": "Ofzen — cofres mudam de código",
+     "url": "https://www.rosenberryrooms.com/?p=378300"
+    }
+   ],
+   "locais": [
+    {
+     "id": "b-fleeca-key-lento",
+     "nome": "Fleeca – Key Lento",
+     "zona": "Key Lento",
+     "condado": "Mariana",
+     "take": "$5k–20k"
+    },
+    {
+     "id": "b-shorefront-watson-bay",
+     "nome": "Shorefront – Watson Bay",
+     "zona": "Watson Bay",
+     "condado": "Mariana",
+     "take": "$5k–20k"
+    },
+    {
+     "id": "b-gibson-brothers-bank-mariana-county",
+     "nome": "Gibson Brothers Bank – Mariana County",
+     "zona": "Mariana County",
+     "condado": "Mariana",
+     "take": "$10k–30k"
+    },
+    {
+     "id": "b-lombank-peacock-bay",
+     "nome": "Lombank – Peacock Bay",
+     "zona": "Peacock Bay",
+     "condado": "Vice-Dale",
+     "take": "$5k–20k"
+    },
+    {
+     "id": "b-fleeca-peacock-bay",
+     "nome": "Fleeca – Peacock Bay",
+     "zona": "Peacock Bay",
+     "condado": "Vice-Dale",
+     "take": "$5k–20k"
+    },
+    {
+     "id": "b-shorefront-downtown",
+     "nome": "Shorefront – Downtown",
+     "zona": "Downtown",
+     "condado": "Vice-Dale",
+     "take": "$5k–15k"
+    },
+    {
+     "id": "b-shorefront-rockridge",
+     "nome": "Shorefront – Rockridge",
+     "zona": "Rockridge",
+     "condado": "Vice-Dale",
+     "take": "$5k–20k"
+    },
+    {
+     "id": "b-lombank-bayside",
+     "nome": "Lombank – Bayside",
+     "zona": "Bayside",
+     "condado": "Vice-Dale",
+     "take": "$15k–45k"
+    },
+    {
+     "id": "b-fleeca-washington-beach",
+     "nome": "Fleeca – Washington Beach",
+     "zona": "Washington Beach",
+     "condado": "Vice-Dale",
+     "take": "$10k–30k"
+    },
+    {
+     "id": "b-lombank-ocean-beach",
+     "nome": "Lombank – Ocean Beach",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$15k–45k"
+    },
+    {
+     "id": "b-fleeca-ocean-beach",
+     "nome": "Fleeca – Ocean Beach",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$5k–15k"
+    },
+    {
+     "id": "b-shorefront-ocean-beach",
+     "nome": "Shorefront – Ocean Beach",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$5k–15k"
+    },
+    {
+     "id": "b-druthers-state-bank-leonard-county",
+     "nome": "Druthers State Bank – Leonard County",
+     "zona": "Leonard County",
+     "condado": "Leonard",
+     "take": "$15k–45k"
+    },
+    {
+     "id": "b-shorefront-ambrosia",
+     "nome": "Shorefront – Ambrosia",
+     "zona": "Ambrosia",
+     "condado": "Kelly",
+     "take": "$5k–15k"
+    }
+   ]
+  },
+  {
+   "id": "cofres",
+   "nome": "Cofres de bancos grandes",
+   "quantidade": 8,
+   "desbloqueio": "Fim do Capítulo 4, depois da missão opcional That's Where The Money Is… (Yasmani)",
+   "completa": "Cofre, gaveta do caixa e cofre pequeno",
+   "cem": "Todos os bancos (22)",
+   "pagamento": "Notas marcadas; até $205,000",
+   "trofeu": "Maximum Withdrawal: roubar 5 cofres e fugir",
+   "dicas": [
+    "Os cofres só abrem quando chega a carrinha blindada: segue-a até ao banco e entra quando o guarda abre.",
+    "O Yasmani vende rotas das carrinhas por $10,000 depois de fazeres 2 Payday Loans dele.",
+    "Ficas logo com 4 estrelas: leva colete, foge de mota rápida e troca de veículo.",
+    "Com os dois personagens carregas quatro sacos; passa o saco quando encher.",
+    "Em Ocean Beach há vários bancos com o mesmo nome: confirma no mapa qual é o grande."
+   ],
+   "fontes": [
+    {
+     "title": "PowerPyx — Bank Jobs",
+     "url": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "title": "MetaForge — Robberies & heists",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    },
+    {
+     "title": "GameLeap — Robberies guide",
+     "url": "https://www.gameleap.com/articles/gta-6-robberies-bank-jobs"
+    }
+   ],
+   "locais": [
+    {
+     "id": "v-lombank-downtown",
+     "nome": "Lombank – Downtown",
+     "zona": "Downtown",
+     "condado": "Vice-Dale",
+     "take": "$135k–205k",
+     "seguranca": "Alta"
+    },
+    {
+     "id": "v-lombank-ocean-beach",
+     "nome": "Lombank – Ocean Beach",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$135k–205k",
+     "seguranca": "Alta"
+    },
+    {
+     "id": "v-fleeca-vcia-aeroporto",
+     "nome": "Fleeca – VCIA (aeroporto)",
+     "zona": "VCIA (aeroporto)",
+     "condado": "Vice-Dale",
+     "take": "$100k–150k",
+     "seguranca": "Alta"
+    },
+    {
+     "id": "v-fleeca-downtown",
+     "nome": "Fleeca – Downtown",
+     "zona": "Downtown",
+     "condado": "Vice-Dale",
+     "take": "$100k–150k",
+     "seguranca": "Alta"
+    },
+    {
+     "id": "v-shorefront-ocean-beach",
+     "nome": "Shorefront – Ocean Beach",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$95k–140k",
+     "seguranca": "Alta"
+    },
+    {
+     "id": "v-fleeca-ocean-beach",
+     "nome": "Fleeca – Ocean Beach",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$75k–135k",
+     "seguranca": "Alta"
+    },
+    {
+     "id": "v-lombank-2-ocean-beach",
+     "nome": "Lombank (2.º) – Ocean Beach",
+     "zona": "Ocean Beach",
+     "condado": "Vice-Dale",
+     "take": "$75k–135k",
+     "seguranca": "Alta"
+    },
+    {
+     "id": "v-fleeca-tequesta",
+     "nome": "Fleeca – Tequesta",
+     "zona": "Tequesta",
+     "condado": "Vice-Dale",
+     "take": "$65k–110k",
+     "seguranca": "Alta"
+    }
+   ]
+  },
+  {
+   "id": "gangs",
+   "nome": "Operações ilegais (gangs)",
+   "quantidade": 39,
+   "desbloqueio": "À medida que conheces cada gang na história",
+   "completa": "Apanhar todos os objetos de valor marcados no cartão do mapa",
+   "cem": "Todas as 39",
+   "pagamento": "Dinheiro, droga e objetos de valor (arma única, relógio, cofre)",
+   "trofeu": "Pest Control: uma operação de cada gang",
+   "dicas": [
+    "Limpar os guardas não chega: leva os objetos de valor do cartão.",
+    "Os locais limpos voltam a encher-se com o tempo.",
+    "Os códigos indicados vêm de um guia e podem não funcionar no teu jogo."
+   ],
+   "fontes": [
+    {
+     "title": "TheClick — Illegal Operations (39)",
+     "url": "https://www.theclick.gg/?p=127776"
+    },
+    {
+     "title": "MetaForge — Robberies & heists",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    },
+    {
+     "title": "PowerPyx — Illegal Gang Operations",
+     "url": "https://www.powerpyx.com/?p=372652"
+    }
+   ],
+   "locais": [
+    {
+     "id": "g-fishing-shacks",
+     "nome": "Fishing Shacks",
+     "zona": "Wetman Bay",
+     "condado": "Kingfishers",
+     "take": null,
+     "valiosos": "W-22"
+    },
+    {
+     "id": "g-sunrise-rv-park",
+     "nome": "Sunrise RV Park",
+     "zona": "Cottonmouth Lake, perto de Hamlet",
+     "condado": "Kingfishers",
+     "take": null,
+     "codigo": "6769 (cofre da doca)",
+     "valiosos": "Revólver Akulus, 2 cofres"
+    },
+    {
+     "id": "g-manatee-motel",
+     "nome": "Manatee Motel",
+     "zona": "Cottonmouth Lake, sul de Hamlet",
+     "condado": "Kingfishers",
+     "take": null,
+     "valiosos": "Laird 350, cofre"
+    },
+    {
+     "id": "g-kingpin-bowling",
+     "nome": "Kingpin Bowling",
+     "zona": "Port Gellhorn",
+     "condado": "Kolts & Associates",
+     "take": null,
+     "codigo": "0300",
+     "valiosos": "3 valiosos incl. cofre"
+    },
+    {
+     "id": "g-june-warehouse",
+     "nome": "June Warehouse",
+     "zona": "Port Gellhorn (oeste do Delights)",
+     "condado": "Kolts & Associates",
+     "take": null,
+     "valiosos": "3 valiosos incl. cofre"
+    },
+    {
+     "id": "g-la-cascara-motel",
+     "nome": "La Cascara Motel",
+     "zona": "Port Gellhorn (Draper Island)",
+     "condado": "Kolts & Associates",
+     "take": null,
+     "codigo": "6969",
+     "valiosos": "3 valiosos incl. cofre"
+    },
+    {
+     "id": "g-brooks-boatworks",
+     "nome": "Brooks Boatworks",
+     "zona": "Port Gellhorn norte",
+     "condado": "Kolts & Associates",
+     "take": null,
+     "codigo": "6823",
+     "valiosos": "Clunker 556, Smuggler Caracara, 2 cofres"
+    },
+    {
+     "id": "g-stash-house",
+     "nome": "Stash House",
+     "zona": "Port Gellhorn norte",
+     "condado": "Kolts & Associates",
+     "take": null,
+     "valiosos": "Kolt & Associates 556, cofre"
+    },
+    {
+     "id": "g-m7-compound-nova-auto-junkyard",
+     "nome": "M7 Compound (Nova Auto Junkyard)",
+     "zona": "Hamlet",
+     "condado": "M7",
+     "take": null,
+     "codigo": "7777",
+     "valiosos": "Marabunta Grande KZ-59, Teniente Manana, cofre"
+    },
+    {
+     "id": "g-weed-grow",
+     "nome": "Weed Grow",
+     "zona": "Lake Tallaloko, Lummox County",
+     "condado": "M7",
+     "take": null,
+     "valiosos": "Type 9, Verdant Buccaneer, 2 cofres"
+    },
+    {
+     "id": "g-palmer-fishing-warehouse",
+     "nome": "Palmer Fishing Warehouse",
+     "zona": "Bobcat Key, oeste de Watson Bay",
+     "condado": "La Polilla Negra",
+     "take": null,
+     "codigo": "1886 (pode falhar: vê o computador em baixo)",
+     "valiosos": "KZ-59, relógio Octane Elite, cofre"
+    },
+    {
+     "id": "g-watson-bay-safehouse",
+     "nome": "Watson Bay Safehouse",
+     "zona": "Watson Bay",
+     "condado": "La Polilla Negra",
+     "take": null,
+     "codigo": "1819 (cozinha)",
+     "valiosos": "VF-G1, relógio Ark Royal Quantum, Black Moth Kamacho"
+    },
+    {
+     "id": "g-farm-fix-meth-lab",
+     "nome": "Farm Fix Meth Lab",
+     "zona": "Belville",
+     "condado": "Final Chapter",
+     "take": null,
+     "codigo": "2121",
+     "valiosos": "Throttler Verro, Searing Zombie Bobber"
+    },
+    {
+     "id": "g-biker-hideout-thirsty-wolf",
+     "nome": "Biker Hideout (Thirsty Wolf)",
+     "zona": "Sul do Lago Leonida, este de Ambrosia",
+     "condado": "Final Chapter",
+     "take": null,
+     "codigo": "1982",
+     "valiosos": "Monarch Avarus, Ride Free H&L .38"
+    },
+    {
+     "id": "g-hog-stars-garage",
+     "nome": "Hog Stars Garage",
+     "zona": "Ambrosia",
+     "condado": "Final Chapter",
+     "take": null,
+     "valiosos": "Final Chapter Shortstraw, Devil's Rope Gauntlet"
+    },
+    {
+     "id": "g-irons-building-supply",
+     "nome": "Irons Building Supply",
+     "zona": "Ambrosia (sudoeste do lago)",
+     "condado": "Final Chapter",
+     "take": null,
+     "valiosos": "Final Chapter KVGA-12"
+    },
+    {
+     "id": "g-sound4sound-studio",
+     "nome": "Sound4Sound Studio",
+     "zona": "Stockyard",
+     "condado": "San4San",
+     "take": null,
+     "valiosos": "San4San K17, Bourbon Windsor"
+    },
+    {
+     "id": "g-la-perle-trap-house",
+     "nome": "La Perle Trap House",
+     "zona": "La Perle",
+     "condado": "San4San",
+     "take": null,
+     "valiosos": "Charred Toros, Chromium W-10"
+    },
+    {
+     "id": "g-illegal-sneaker-trade",
+     "nome": "Illegal Sneaker Trade",
+     "zona": "La Perle",
+     "condado": "San4San",
+     "take": null,
+     "codigo": "4124",
+     "valiosos": "Cofre"
+    },
+    {
+     "id": "g-janjak-s-garage",
+     "nome": "JanJak's Garage",
+     "zona": "La Perle sul",
+     "condado": "San4San",
+     "take": null,
+     "codigo": "4444",
+     "valiosos": "KZ-59, Pink Gin Tulip, cofre"
+    },
+    {
+     "id": "g-parlor-apartments",
+     "nome": "Parlor Apartments",
+     "zona": "Rockridge",
+     "condado": "San4San",
+     "take": null,
+     "valiosos": "San4San Gorse 425, cofre"
+    },
+    {
+     "id": "g-southside-trap-house",
+     "nome": "Southside Trap House",
+     "zona": "Southside",
+     "condado": "PTT Youngin$",
+     "take": null,
+     "valiosos": "Relógio Ark Royal Ashore"
+    },
+    {
+     "id": "g-kamar-devon-community-center",
+     "nome": "Kamar Devon Community Center",
+     "zona": "Southside norte",
+     "condado": "PTT Youngin$",
+     "take": null,
+     "valiosos": "Relógio Argonaut, PTT Youngin$ K17"
+    },
+    {
+     "id": "g-saber-shipping-yard",
+     "nome": "Saber Shipping Yard",
+     "zona": "Little Cuba",
+     "condado": "Guardia Brothers",
+     "take": null,
+     "codigo": "8046",
+     "valiosos": "Cherry Bomb Chino, Guardian ES9, cofre"
+    },
+    {
+     "id": "g-casa-guardia",
+     "nome": "Casa Guardia",
+     "zona": "Little Cuba",
+     "condado": "Guardia Brothers",
+     "take": null,
+     "codigo": "1965",
+     "valiosos": "FRA, relógio Ambassador, Nightlight Schafter"
+    },
+    {
+     "id": "g-saber-shipping-facility",
+     "nome": "Saber Shipping Facility",
+     "zona": "Balsero",
+     "condado": "Guardia Brothers",
+     "take": null,
+     "codigo": "1122",
+     "valiosos": "Ark Royal Ashore, VF5, cofre"
+    },
+    {
+     "id": "g-exotic-animals-front",
+     "nome": "Exotic Animals Front",
+     "zona": "Key Lento (Three Sheets)",
+     "condado": "Outros criminosos",
+     "take": null,
+     "valiosos": "Cofre"
+    },
+    {
+     "id": "g-mill-station-radar-base",
+     "nome": "Mill Station Radar Base",
+     "zona": "Norte de Watson Bay",
+     "condado": "Outros criminosos",
+     "take": null,
+     "valiosos": "Hostile Super400, cofre"
+    },
+    {
+     "id": "g-industrial-weed-grow",
+     "nome": "Industrial Weed Grow",
+     "zona": "Breakwater Quarry",
+     "condado": "Outros criminosos",
+     "take": null,
+     "valiosos": "Cultivator Sandking, Chronic Vatra, cofre"
+    },
+    {
+     "id": "g-slator-towing-inc",
+     "nome": "Slator Towing Inc",
+     "zona": "Salton",
+     "condado": "Outros criminosos",
+     "take": null,
+     "valiosos": "Bloodbath Phoenix, cofre"
+    },
+    {
+     "id": "g-leonida-carrier-warehouse",
+     "nome": "Leonida Carrier Warehouse",
+     "zona": "Balsero",
+     "condado": "Outros criminosos",
+     "take": null,
+     "codigo": "9256",
+     "valiosos": "Gunrunner Kamacho, GRX 556, relógio Midas"
+    },
+    {
+     "id": "g-cigar-import-front",
+     "nome": "Cigar Import Front",
+     "zona": "La Perle (Palmis Liquor)",
+     "condado": "Outros criminosos",
+     "take": null,
+     "codigo": "1426 (porta, não o cofre)",
+     "valiosos": "Cofre"
+    },
+    {
+     "id": "g-chatfield-storage-logistics",
+     "nome": "Chatfield Storage & Logistics",
+     "zona": "Waxman Island",
+     "condado": "Outros criminosos",
+     "take": null,
+     "codigo": "5800",
+     "valiosos": "Purple Drank Emerus, Quarter Mile ES9, cofre"
+    },
+    {
+     "id": "g-ocean-beach-lab",
+     "nome": "Ocean Beach Lab",
+     "zona": "Ocean Beach (salão Gabriel Wexler)",
+     "condado": "Outros criminosos",
+     "take": null,
+     "valiosos": "Zodiac Nipper .38, cofre"
+    },
+    {
+     "id": "g-vespucci-mansion",
+     "nome": "Vespucci Mansion",
+     "zona": "Vespucci Island",
+     "condado": "Outros criminosos",
+     "take": null,
+     "valiosos": "Royal Ruby Emerus, Kingpin Heathen, 2 cofres"
+    },
+    {
+     "id": "g-gas-station-meth-front",
+     "nome": "Gas Station Meth Front",
+     "zona": "Emerald Springs, sudoeste de Ambrosia",
+     "condado": "Outros criminosos",
+     "take": null,
+     "valiosos": "Cofre"
+    },
+    {
+     "id": "g-walker-farm",
+     "nome": "Walker Farm",
+     "zona": "Frogswater",
+     "condado": "Outros criminosos",
+     "take": null,
+     "valiosos": "Cofre (junto aos computadores, entrada norte)"
+    },
+    {
+     "id": "g-backroom-weed-front",
+     "nome": "Backroom Weed Front",
+     "zona": "Port Gellhorn (Pearl House)",
+     "condado": "Outros criminosos",
+     "take": null,
+     "valiosos": "Cofre"
+    },
+    {
+     "id": "g-carter-mining-boathouse",
+     "nome": "Carter Mining Boathouse",
+     "zona": "Bonanza (margem norte)",
+     "condado": "Outros criminosos",
+     "take": null,
+     "valiosos": "Cofre (entra pelo lado sudeste, à esquerda)"
+    }
+   ]
+  },
+  {
+   "id": "carrinhas",
+   "nome": "Carrinhas blindadas",
+   "quantidade": "Dinâmicas (sem local fixo)",
+   "desbloqueio": "Dicas compradas ao Yasmani no Capítulo 4",
+   "completa": "Parar a carrinha, abrir as portas e fugir com o dinheiro",
+   "cem": "Não indicado",
+   "pagamento": "Não indicado",
+   "trofeu": "A Classic Blitz Play: roubar uma e fugir",
+   "dicas": [
+    "Planeia a rota de fuga antes de atacar.",
+    "Em Twist Wrist, Smash, Grab (Cap. 2) aprendes o método: rebentar as portas de trás com distância."
+   ],
+   "fontes": [
+    {
+     "title": "MetaForge — Robberies & heists",
+     "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+    },
+    {
+     "title": "KeenGamer — Bank robbery guide",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/"
+    }
+   ],
+   "locais": []
+  },
+  {
+   "id": "atms",
+   "nome": "Multibancos (ATMs)",
+   "quantidade": "Não indicado",
+   "desbloqueio": "Capítulo 3, pelas dicas do Yasmani depois dos trabalhos de joalharia",
+   "completa": "Arrancar o ATM com um veículo com guincho e abri-lo",
+   "cem": "Não indicado",
+   "pagamento": "Notas marcadas",
+   "dicas": [
+    "O Yasmani tem um veículo com guincho na loja dele.",
+    "Abre o ATM arrastando-o ou com explosivos, depois vende as notas."
+   ],
+   "fontes": [
+    {
+     "title": "PowerPyx — All Robbery Types",
+     "url": "https://www.powerpyx.com/?p=375681"
+    },
+    {
+     "title": "RankedBoost — Robberies",
+     "url": "https://rankedboost.com/gta/robberies/"
+    }
+   ],
+   "locais": []
+  },
+  {
+   "id": "casas",
+   "nome": "Casas",
+   "quantidade": "Qualquer casa azul-escura no mapa",
+   "desbloqueio": "Desde o Capítulo 1",
+   "completa": "Não aplicável",
+   "cem": "Não indicado",
+   "pagamento": "Dinheiro, droga, armas, munições e colecionáveis",
+   "dicas": [
+    "Algumas casas têm alarme; ser visto sobe o nível de procurado."
+   ],
+   "fontes": [
+    {
+     "title": "GameLeap — Robberies guide",
+     "url": "https://www.gameleap.com/articles/gta-6-robberies-bank-jobs"
+    }
+   ],
+   "locais": []
+  }
+ ],
+ "receptadores": [
+  {
+   "nome": "Brian",
+   "local": "Sul de Key Lento",
+   "desde": "Capítulo 1",
+   "compra": "Tudo, a preços baixos"
+  },
+  {
+   "nome": "Donnie",
+   "local": "Sul de Key Lento",
+   "desde": "Capítulo 1",
+   "compra": "Droga (deixa de comprar depois de Swamped)"
+  },
+  {
+   "nome": "Dunk",
+   "local": "Port Gellhorn",
+   "desde": "Capítulo 2",
+   "compra": "Droga e joias, a preços baixos"
+  },
+  {
+   "nome": "Moses",
+   "local": "Port Gellhorn",
+   "desde": "Capítulo 2",
+   "compra": "Carros sem localizador"
+  },
+  {
+   "nome": "Tyrone",
+   "local": "La Perle, Vice City",
+   "desde": "Capítulo 3",
+   "compra": "Droga"
+  },
+  {
+   "nome": "Yasmani",
+   "local": "Little Cuba, Vice City",
+   "desde": "Capítulo 3",
+   "compra": "Joias e notas marcadas (paga mais)"
+  },
+  {
+   "nome": "Randy",
+   "local": "Balsero, Vice City",
+   "desde": "Capítulo 3",
+   "compra": "Carros de luxo com localizador avançado"
+  }
+ ],
+ "fontesReceptadores": [
+  {
+   "title": "MetaForge — Robberies & heists",
+   "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide"
+  }
+ ]
+}

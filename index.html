@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neon Coast — Missões</title>
+<meta name="claude:search" content="Companion pessoal para GTA VI: lista de missões por capítulo com pesquisa e filtros, e uma ficha por missão com o que fazer antes de começar, escolhas, dicas por fase e notas. Estilo néon noturno em rosa, laranja e azul-petróleo, pensado para telemóvel. Tem ainda uma checklist de 100%, um planeador de rotas de roubo e progresso sincronizado. Inclui um mapa ilustrado da Leonida com pins por missão e por roubo, e uma lista de todos os roubos (bancos, joalharias, penhores, Payday Loans, operações de gangs) com valores e progresso. Funciona como um checklist e guia de missões.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@500;600;700;800&display=swap">
+<style>
+/* VOICE: a pocket companion used mid-game, at night — fast, legible, a little loud.
+   IDEA: the in-game mission journal on a phone held next to the controller.
+   PICTURE: the mission list itself, with chapter tabs and filters, then the mission sheet.
+   COLOUR and TYPE: Neon Coast night — plum-black ground, neon pink lead, sunset orange/yellow and ocean teal as signals; Anton titles, Manrope UI, JetBrains Mono numbers.
+   LAYOUT: one 480px phone column, sticky header with progress, list → detail on the hash. */
+:root{color-scheme:dark;--bg:#0b0716;--s1:#140d24;--s2:#1e1533;--line:#3a2c55;--line2:#6d5a8c;--ink:#fdf3ff;--mut:#b9a8cf;--pink:#ff2e88;--org:#ff8a3d;--yel:#ffd23f;--teal:#19e3c9;--red:#ff5c5c;--on:#1a0614;--pinks:#3a1030;--orgs:#3a1f12;--yels:#33290c;--teals:#0c2e2c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 15px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0}
+.d{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.app{max-width:480px;margin:0 auto;min-height:100vh;background:var(--bg);position:relative}
+@media (min-width:520px){body{background:#06030c}.app{border-inline:1px solid var(--line)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0B0714">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Neon Coast">
+</head>
+<body>
+<div class="app">
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--bg);padding:16px 16px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand b{font-size:13px;font-weight:800;color:var(--mut)}
+.prog{display:flex;align-items:baseline;gap:8px;margin:6px 0 10px}
+.prog h1{font-size:34px}
+.bar{height:6px;border-radius:3px;background:var(--s2);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--yel),var(--org),var(--pink));width:0;transition:width .4s}
+.tabs{display:flex;gap:4px;overflow-x:auto;margin:12px -16px 0;padding:0 16px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:0;background:none;padding:10px 12px 12px;color:var(--mut);font-weight:800;font-size:13px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--pink)}
+.tab small{font:600 11px "JetBrains Mono",monospace;color:var(--mut);margin-left:4px}
+</style>
+<header class="top" id="top">
+  <div class="brand"><b>Neon Coast · GTA VI <button type="button" class="sync" data-sync>Só neste aparelho</button></b><b class="mono" id="pct">0%</b></div>
+  <div class="prog"><h1 class="d" id="ptitle">Missões</h1><span class="mono" id="pcount" style="color:var(--mut);font-size:13px"></span></div>
+  <div class="bar" aria-hidden="true"><i id="pbar"></i></div>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Capítulos"></nav>
+</header>
+
+<style>
+.list{padding:16px;display:flex;flex-direction:column;gap:12px}
+.search{display:flex;align-items:center;gap:8px;height:48px;padding:0 14px;background:var(--s1);border:1px solid var(--line2);border-radius:10px;color:var(--mut)}
+.search input{flex:1;background:none;border:0;outline:0;font-size:16px;color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:0 16px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:999px;background:var(--s2);border:1px solid var(--line2);font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--pinks);border-color:var(--pink);color:var(--pink)}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;color:var(--mut)}
+.meta button{background:none;border:0;color:var(--pink);font-weight:800;font-size:12px;cursor:pointer;padding:8px 0}
+.card{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:14px;background:var(--s1);border:1px solid var(--line);border-radius:16px;text-decoration:none;color:inherit}
+.card:hover{background:var(--s2)}
+.card.done{opacity:.62}
+.num{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font:600 13px "JetBrains Mono",monospace;background:var(--s2);color:var(--mut)}
+.card.hist .num{background:var(--pink);color:var(--on)}
+.card.opc .num{background:var(--teals);color:var(--teal)}
+.card.tar .num{background:var(--yels);color:var(--yel)}
+.card.done .num{background:var(--teal);color:var(--on)}
+.ct{font-weight:800;font-size:16px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.tag{display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 7px;border-radius:4px;font-size:11px;font-weight:800;white-space:nowrap}
+.t-red{border:1px solid var(--red);color:var(--red)}.t-pink{background:var(--pinks);color:var(--pink)}.t-yel{background:var(--yels);color:var(--yel)}.t-teal{background:var(--teals);color:var(--teal)}.t-org{background:var(--orgs);color:var(--org)}.t-mut{background:var(--s2);color:var(--mut)}
+.tick{width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);background:none;display:grid;place-items:center;color:var(--mut);cursor:pointer}
+.tick[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--on)}
+.empty{padding:40px 16px;text-align:center;color:var(--mut)}
+.foot{padding:8px 16px 110px;font-size:12px;color:var(--mut)}
+</style>
+<main id="listView">
+  <section class="list" aria-label="Lista de missões">
+    <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14zM20 20l-4-4"/></svg><span class="sr" style="position:absolute;left:-9999px">Procurar</span><input id="q" type="search" placeholder="Procurar missão, zona ou personagem" autocomplete="off"></label>
+    <div class="chips" id="chips" role="group" aria-label="Filtros"></div>
+    <div class="meta"><span id="count">A carregar missões…</span><button id="clear" type="button" hidden>Limpar filtros</button></div>
+    <div id="cards" style="display:flex;flex-direction:column;gap:10px"></div>
+  </section>
+  <p class="foot">Dicas reescritas a partir dos guias ligados em cada missão (VGC, Dork e outros). O progresso e as notas ficam só neste browser.</p>
+</main>
+
+<style>
+.det{padding:0 0 120px}
+.hero{position:relative;overflow:hidden;padding:20px 16px 24px;background:var(--s1);border-bottom:1px solid var(--line)}
+.sun{position:absolute;right:-50px;top:-50px;width:170px;height:170px;border-radius:50%;background:linear-gradient(180deg,var(--yel),var(--org) 50%,var(--pink));opacity:.9}
+.back{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px 0 6px;margin-left:-6px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:800;font-size:13px}
+.back:hover{background:var(--s2)}
+.hero h2{position:relative;font-size:clamp(34px,10vw,44px);margin:10px 0 8px;max-width:330px;text-wrap:balance}
+.hero p{position:relative;margin:0;color:var(--mut);font-size:13px}
+.sec{margin:20px 16px 0;padding:16px;background:var(--s1);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;gap:12px}
+.sec h3{font-size:12px;font-weight:800;color:var(--mut)}
+.sec h3.d{font-size:24px;color:var(--ink)}
+.warn{border-color:var(--org)}
+.chk{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.chk input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--teal)}
+.ph{font-size:12px;font-weight:800;color:var(--pink);margin-top:4px}
+.tip{display:flex;flex-direction:column;gap:6px;padding:12px;background:var(--s2);border-radius:10px}
+.tip p,.sec p{margin:0}
+.sw{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:20px 16px 0;min-height:52px;padding:0 16px;background:var(--s1);border:1px solid var(--line);border-radius:16px;cursor:pointer}
+.sw input{width:22px;height:22px;accent-color:var(--pink)}
+.sp{filter:blur(6px);user-select:none}
+textarea{width:100%;min-height:96px;resize:vertical;padding:12px;background:var(--s2);border:1px solid var(--line2);border-radius:10px;font-size:16px}
+.lnk{display:flex;justify-content:space-between;align-items:center;min-height:48px;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;gap:12px}
+.lnk span:last-child{color:var(--pink);font-size:12px;font-weight:800;flex:none}
+.dock{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;padding:12px 16px 24px;background:var(--s1);border-top:1px solid var(--line);display:flex;gap:8px;z-index:30}
+.btn{flex:1;height:48px;border-radius:10px;border:1px solid transparent;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.08em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.b1{background:var(--pink);color:var(--on)}.b2{background:var(--s2);border-color:var(--line2);color:var(--ink)}
+.b1[aria-pressed=true]{background:var(--teal)}
+</style>
+<main id="detView" class="det" hidden></main>
+<style>
+.mapv{position:relative;height:100vh;height:100dvh;overflow:hidden;background:#070b1d}
+#msvg{display:block;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none}
+#msvg:active{cursor:grabbing}
+#msvg #districts{opacity:0;transition:opacity .3s}#msvg.zoomed #districts{opacity:1}#msvg #labels{transition:opacity .3s}#msvg.zoomed #labels{opacity:.18}
+#msvg .pin{cursor:pointer;outline:none}#msvg .pin:focus-visible path{stroke:#19e3c9;stroke-width:3}#msvg.editing .pin{cursor:move}
+.mtop{position:absolute;top:0;left:0;right:0;padding:14px 16px 0;display:flex;flex-direction:column;gap:10px;pointer-events:none;background:linear-gradient(#0b0716e6,#0b071600)}
+.mtop>*{pointer-events:auto}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mhead h2{font-size:30px}
+.mtools{position:absolute;right:12px;top:150px;display:flex;flex-direction:column;gap:8px}
+.mt{width:44px;height:44px;border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04)),rgba(28,18,48,.4);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 8px 20px rgba(0,0,0,.35);color:var(--ink);font-weight:800;font-size:18px;cursor:pointer;display:grid;place-items:center}
+.mt[aria-pressed=true]{background:var(--pink);color:var(--on);border-color:var(--pink)}
+.mt small{font-size:10px;font-weight:800}
+.legend{position:absolute;left:12px;bottom:92px;display:flex;gap:10px;flex-wrap:wrap;padding:8px 12px;border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04)),rgba(28,18,48,.4);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 8px 20px rgba(0,0,0,.35);font-size:11px;font-weight:700;color:var(--mut)}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+#msheet{position:absolute;left:0;right:0;bottom:0;z-index:45;background:var(--s1);border-top:1px solid var(--line);border-radius:16px 16px 0 0;padding:8px 16px 18px;box-shadow:0 -12px 32px #0009}
+#msheet .grab{width:40px;height:4px;border-radius:2px;background:var(--line2);margin:0 auto 10px}
+.nav{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;width:min(400px,calc(100% - 28px));height:62px;padding:5px;border-radius:999px;
+  background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.05)) ,rgba(28,18,48,.38);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
+  border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(255,255,255,.04),0 12px 32px rgba(0,0,0,.45)}
+.nav[hidden]{display:none}
+#mfilters[data-layer=r] [data-mc]{display:none}
+.nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;border-radius:999px;color:rgba(253,243,255,.72);text-decoration:none;font-size:11px;font-weight:800;transition:background .25s,color .25s}
+.nav a[aria-current=page]{color:var(--pink);background:rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+.nav a:active{transform:scale(.96)}
+</style>
+<main id="mapView" class="mapv" hidden>
+  <svg id="msvg" role="img" aria-label="Mapa ilustrado da Leonida com as missões"></svg>
+  <div class="mtop">
+    <div class="mhead"><h2 class="d">Mapa</h2><span class="mono" id="mcount" style="font-size:12px;color:var(--mut)"></span></div>
+    <div class="chips" id="mfilters" role="group" aria-label="Filtros do mapa" style="margin:0 -16px">
+      <button class="chip" type="button" data-ml="m" aria-pressed="true">Missões</button>
+      <button class="chip" type="button" data-ml="r" aria-pressed="false">Roubos</button>
+      <span aria-hidden="true" style="flex:none;width:1px;background:var(--line2);margin:6px 2px"></span>
+      <button class="chip" type="button" data-mc="all" aria-pressed="true">Todos</button>
+      <button class="chip" type="button" data-mc="1" aria-pressed="false">Cap. 1 · Keys</button>
+      <button class="chip" type="button" data-mc="2" aria-pressed="false">Cap. 2 · Port Gellhorn</button>
+      <button class="chip" type="button" data-mc="3" aria-pressed="false">Cap. 3</button>
+      <button class="chip" type="button" data-mc="4" aria-pressed="false">Cap. 4</button>
+      <button class="chip" type="button" data-mc="5" aria-pressed="false">Cap. 5</button>
+      <button class="chip" type="button" data-mt="todo" aria-pressed="false">Só por fazer</button>
+    </div>
+  </div>
+  <div class="mtools">
+    <button class="mt" id="zin" type="button" aria-label="Aproximar">+</button>
+    <button class="mt" id="zout" type="button" aria-label="Afastar">−</button>
+    <button class="mt" id="zfit" type="button" aria-label="Ver Leonida inteira"><small>TUDO</small></button>
+    <button class="mt" id="zvc" type="button" aria-label="Ir para Vice City"><small>VC</small></button>
+    <button class="mt" id="medit" type="button" aria-pressed="false" aria-label="Editar posições dos pins"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></svg></button>
+  </div>
+  <div class="legend" id="mlegend" aria-hidden="true"><span><i style="background:#ff2e88"></i>História</span><span><i style="background:#19e3c9"></i>Opcional</span><span><i style="background:#ffd23f"></i>Tarefa</span><span><i style="background:#ff5c5c"></i>Sem retorno</span><span>Posições aproximadas</span></div>
+  <div id="msheet" hidden></div>
+</main>
+
+<style>
+.rtop{position:sticky;top:0;z-index:20;background:var(--bg);padding:16px 16px 12px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.rwrap{padding:16px 16px 120px;display:flex;flex-direction:column;gap:16px}#rlist{display:flex;flex-direction:column;gap:16px}
+.rcat{background:var(--s1);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.rhead{padding:16px;display:flex;flex-direction:column;gap:8px;position:relative}
+.rhead h3{font-size:26px;padding-right:70px}
+.rcount{position:absolute;right:16px;top:18px;font:600 13px "JetBrains Mono",monospace;color:var(--mut)}
+.rmeta{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13px}
+.rmeta dt{color:var(--mut);font-weight:700}.rmeta dd{margin:0}
+.rhead details summary{cursor:pointer;font-weight:800;font-size:13px;color:var(--pink);padding:6px 0;list-style:none}
+.rhead details ul{margin:6px 0 0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:6px}
+.rrow{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.rrow.done .rn{color:var(--mut);text-decoration:line-through}
+.rn{font-weight:800;font-size:15px;line-height:1.3}
+.rs{font-size:12px;color:var(--mut)}
+.fence{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;padding:12px 16px;border-top:1px solid var(--line);font-size:13px}
+</style>
+<main id="robView" hidden>
+  <header class="rtop">
+    <div class="brand"><b>Neon Coast · GTA VI <button type="button" class="sync" data-sync>Só neste aparelho</button></b><b class="mono" id="rpct">0%</b></div>
+    <div style="display:flex;align-items:baseline;gap:8px"><h1 class="d" style="font-size:34px">Roubos</h1><span class="mono" id="rcount" style="color:var(--mut);font-size:13px"></span></div>
+    <div class="bar" aria-hidden="true"><i id="rbar"></i></div>
+    <div class="chips" id="rchips" role="group" aria-label="Categorias de roubo"></div>
+  </header>
+  <section class="rwrap"><div class="plan" id="plan"></div><div id="rlist" style="display:flex;flex-direction:column;gap:16px"></div></section>
+</main>
+
+<style>
+.sync{border:0;cursor:pointer;font-family:inherit;display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;font-size:11px;font-weight:800;background:var(--s2);color:var(--mut);vertical-align:1px}
+.sync.on{background:var(--teals);color:var(--teal)}
+.plan{background:linear-gradient(160deg,#2a1240,#140d24 60%);border:1px solid var(--pink);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.plan h3{font-size:26px}
+.plan .chips{margin:0;padding:0}
+.stop{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.stop i{font-style:normal;display:grid;place-items:center;width:28px;height:28px;border-radius:14px;background:var(--yel);color:var(--on);font:700 12px "JetBrains Mono",monospace}
+.cemv{padding:0 16px 120px}
+.cline{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.cline .bar{grid-column:1/-1;height:5px}
+.step{display:flex;align-items:center;gap:4px}
+.step button{width:36px;height:36px;border-radius:10px;border:1px solid var(--line2);background:var(--s2);font-weight:800;font-size:16px;cursor:pointer}
+.step input{width:72px;height:36px;border-radius:10px;border:1px solid var(--line2);background:var(--s2);text-align:center;font:600 14px "JetBrains Mono",monospace;color:var(--ink)}
+</style>
+<main id="cemView" hidden>
+  <header class="rtop">
+    <div class="brand"><b>Neon Coast · GTA VI <button type="button" class="sync" data-sync>Só neste aparelho</button></b><b class="mono" id="cpct">0%</b></div>
+    <div style="display:flex;align-items:baseline;gap:8px"><h1 class="d" style="font-size:34px">100%</h1><span class="mono" id="ccount" style="color:var(--mut);font-size:13px"></span></div>
+    <div class="bar" aria-hidden="true"><i id="cbar"></i></div>
+  </header>
+  <section class="cemv" id="clist" aria-label="Checklist de 100%"></section>
+</main>
+<nav class="nav" id="nav" aria-label="Secções">
+  <a href="#" id="navList"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Missões</a>
+  <a href="#mapa" id="navMap"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></svg>Mapa</a>
+  <a href="#roubos" id="navRob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10l3 4-8 9-8-9zM4 11h16M10 7l2 13M14 7l-2 13"/></svg>Roubos</a>
+  <a href="#cem" id="navCem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM8 12.5l3 3 5-6"/></svg>100%</a>
+</nav>
+</div>
+
+
+<script>
+{
+const KEY='nc-gta6-v1';
+let st={done:{},checks:{},notes:{},cap:1,spoil:true,rdone:{},rcat:'all',rtodo:false,cem:{},route:[],rz:'vc',rtypes:['joalharias','penhores','payday','bancos'],rn:6,t:0};
+try{st=Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+let pushRemote=()=>{};
+const save=(remote=true)=>{if(remote)st.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}if(remote)pushRemote()};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ICON={check:'<path d="M5 12.5l4.5 4.5L19 7"/>',warn:'<path d="M12 3l9.5 17h-19zM12 10v4M12 17.5h.01"/>',back:'<path d="M15 6l-6 6 6 6"/>'};
+const ic=(n,s=18)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>`;
+const TAG={'poupa-tempo':['Poupa tempo','t-yel'],'evita-alerta':['Evita alerta','t-teal'],'perdivel':['Não percas','t-pink'],'falha':['Falha a missão','t-org']};
+const TIPO={historia:['História','hist'],opcional:['Opcional','opc'],tarefa:['Tarefa','tar']};
+const FILTERS=[
+ {k:'historia',l:'História',f:m=>m.tipo==='historia'},{k:'opcional',l:'Opcionais',f:m=>m.tipo==='opcional'},{k:'tarefa',l:'Tarefas',f:m=>m.tipo==='tarefa'},
+ {k:'snr',l:'Ponto sem retorno',f:m=>!!(m.antesDeComecar.semRetorno||m.antesDeComecar.saveManual)},
+ {k:'perd',l:'Tem perdíveis',f:m=>(m.antesDeComecar.missables||[]).length>0||m.dicas.some(d=>d.tag==='perdivel')},
+ {k:'esc',l:'Tem escolhas',f:m=>m.escolhas.length>0},
+ {k:'todo',l:'Por fazer',f:m=>!st.done[m.id]},{k:'feita',l:'Feitas',f:m=>!!st.done[m.id]}];
+let data=null,all=[],active=new Set(),lastView='#',rob=null,robs=[],cem=null;
+
+function header(){
+  const tot=all.length,dn=all.filter(m=>st.done[m.id]).length,p=tot?Math.round(dn/tot*100):0;
+  $('pct').textContent=p+'%';$('pbar').style.width=p+'%';$('pcount').textContent=`${dn}/${tot} feitas`;
+  $('tabs').innerHTML=data.capitulos.map(c=>{const d=c.missoes.filter(m=>st.done[m.id]).length;
+    return `<button class="tab" role="tab" aria-selected="${c.numero===st.cap}" data-cap="${c.numero}">Cap. ${c.numero}<small>${d}/${c.missoes.length}</small></button>`}).join('');
+}
+function list(){
+  const cap=data.capitulos.find(c=>c.numero===st.cap)||data.capitulos[0];
+  $('ptitle').textContent=cap.titulo;
+  $('chips').innerHTML=FILTERS.map(f=>`<button class="chip" type="button" aria-pressed="${active.has(f.k)}" data-f="${f.k}">${f.l}</button>`).join('');
+  const q=$('q').value.trim().toLowerCase();
+  const groups=['historia','opcional','tarefa'],states=['todo','feita'];
+  let ms=cap.missoes.filter(m=>{
+    const tipoF=FILTERS.filter(f=>groups.includes(f.k)&&active.has(f.k)),stF=FILTERS.filter(f=>states.includes(f.k)&&active.has(f.k)),other=FILTERS.filter(f=>!groups.includes(f.k)&&!states.includes(f.k)&&active.has(f.k));
+    if(tipoF.length&&!tipoF.some(f=>f.f(m)))return false;
+    if(stF.length&&!stF.some(f=>f.f(m)))return false;
+    if(!other.every(f=>f.f(m)))return false;
+    if(q&&!(m.nome+' '+m.zona+' '+m.personagem).toLowerCase().includes(q))return false;
+    return true});
+  $('count').textContent=`${ms.length} ${ms.length===1?'missão':'missões'}`;
+  $('clear').hidden=!active.size&&!q;
+  $('cards').innerHTML=ms.length?ms.map(m=>{
+    const a=m.antesDeComecar,t=TIPO[m.tipo]||TIPO.historia,perd=(a.missables||[]).length+m.dicas.filter(d=>d.tag==='perdivel').length;
+    const fl=[(a.semRetorno||a.saveManual)?`<span class="tag t-red">${ic('warn',12)}Sem retorno</span>`:'',perd?`<span class="tag t-pink">${perd} perdível${perd>1?'eis':''}</span>`:'',m.escolhas.length?`<span class="tag t-mut">${m.escolhas.length} escolha${m.escolhas.length>1?'s':''}</span>`:'',m.tipo!=='historia'?`<span class="tag t-mut">${t[0]}</span>`:''].join('');
+    return `<div class="card ${t[1]} ${st.done[m.id]?'done':''}"><a href="#missao-${esc(m.id)}" class="num" style="text-decoration:none" aria-hidden="true" tabindex="-1">${st.done[m.id]?ic('check'):m.ordem}</a>
+      <a href="#missao-${esc(m.id)}" style="color:inherit;text-decoration:none"><div class="ct">${esc(m.nome)}</div><div class="cs">${esc(m.personagem)} · ${esc(m.zona)}</div>${fl?`<div class="flags">${fl}</div>`:''}</a>
+      <button class="tick" type="button" data-done="${esc(m.id)}" aria-pressed="${!!st.done[m.id]}" aria-label="Marcar ${esc(m.nome)} como feita">${ic('check')}</button></div>`}).join('')
+    :`<div class="empty">Nenhuma missão com estes filtros.<br><button class="chip" type="button" id="clear2" style="margin-top:12px">Limpar filtros</button></div>`;
+}
+function detail(id){
+  const m=all.find(x=>x.id===id);if(!m){location.hash='';return}
+  const a=m.antesDeComecar,ch=st.checks[m.id]||{},sp=st.spoil?'sp':'';
+  const checks=[];if(a.saveManual)checks.push('Fiz um save manual num slot separado');(a.missables||[]).forEach(x=>checks.push('Tratei de: '+x));
+  const fases=[];m.dicas.forEach(d=>{let g=fases.find(f=>f.n===d.fase);if(!g)fases.push(g={n:d.fase,d:[]});g.d.push(d)});
+  const hasBefore=a.semRetorno||a.requisitos||a.nota||checks.length;
+  $('detView').innerHTML=`
+  <section class="hero"><div class="sun" aria-hidden="true"></div>
+    <a class="back" href="${lastView}">${ic('back',20)}Cap. ${m.capitulo||1}</a>
+    <h2 class="d">${esc(m.nome)}</h2>
+    <p>${esc((TIPO[m.tipo]||TIPO.historia)[0])} · ${esc(m.personagem)}</p><p>${esc(m.zona)}</p>
+  </section>
+  <label class="sw"><span><b style="font-size:15px">Modo sem spoilers</b><br><span style="font-size:12px;color:var(--mut)">Desfoca escolhas e o que desbloqueia</span></span><input type="checkbox" id="spoil" ${st.spoil?'checked':''}></label>
+  ${hasBefore?`<section class="sec warn"><div style="display:flex;gap:8px;align-items:center;color:var(--org)">${ic('warn',22)}<h3 class="d">Antes de começar</h3></div>
+    ${a.semRetorno?`<p><b style="color:var(--red)">Ponto sem retorno.</b> ${esc(a.semRetorno)}</p>`:''}
+    ${a.requisitos?`<p><b>Requisitos:</b> ${esc(a.requisitos)}</p>`:''}${a.nota?`<p>${esc(a.nota)}</p>`:''}
+    ${checks.map((c,i)=>`<label class="chk"><input type="checkbox" data-chk="${i}" ${ch[i]?'checked':''}><span>${esc(c)}</span></label>`).join('')}</section>`:''}
+  ${m.escolhas.length?`<section class="sec"><h3>Escolhas</h3>${m.escolhas.map(e=>`<div><b>${esc(e.escolha)}</b><p class="${sp}" style="color:var(--mut);font-size:14px">${esc(e.consequencia)}</p></div>`).join('')}</section>`:''}
+  <section class="sec"><h3 class="d">Dicas por fase</h3>
+    ${fases.map(f=>`<div class="ph">${esc(f.n)}</div>${f.d.map(d=>{const t=TAG[d.tag];return `<div class="tip"><p>${esc(d.texto)}</p>${t?`<span><span class="tag ${t[1]}">${t[0]}</span></span>`:''}</div>`}).join('')}`).join('')||'<p style="color:var(--mut)">Ainda sem dicas.</p>'}
+    ${m.detalhe==='resumo'?'<p style="font-size:12px;color:var(--mut)">Resumo: os guias têm pouca informação sobre esta missão.</p>':''}
+  </section>
+  ${m.recompensa||m.desbloqueia.length?`<section class="sec"><h3>Recompensa e desbloqueios</h3>${m.recompensa?`<p class="mono" style="color:var(--yel);font-size:14px">${esc(m.recompensa)}</p>`:''}${m.desbloqueia.length?`<p class="${sp}">${m.desbloqueia.map(esc).join(' · ')}</p>`:''}</section>`:''}
+  <section class="sec"><label for="note"><h3>As minhas notas</h3></label><textarea id="note" placeholder="Ex.: guardar a adrenalina para o fim">${esc(st.notes[m.id]||'')}</textarea></section>
+  <section class="sec" style="gap:0"><h3 style="margin-bottom:8px">Guias completos</h3>${m.fontes.map(f=>`<a class="lnk" href="${esc(f.url)}" target="_blank" rel="noopener"><span>${esc(f.title)}</span><span>Abrir</span></a>`).join('')}</section>
+  <div class="dock"><a class="btn b2" href="${lastView}">${lastView==='#mapa'?'Mapa':'Lista'}</a><button class="btn b1" type="button" id="doneBtn" aria-pressed="${!!st.done[m.id]}">${ic('check')}${st.done[m.id]?'Feita':'Marcar feita'}</button></div>`;
+  $('spoil').onchange=e=>{st.spoil=e.target.checked;save();detail(id)};
+  $('note').oninput=e=>{st.notes[m.id]=e.target.value;save()};
+  $('doneBtn').onclick=()=>{st.done[m.id]=!st.done[m.id];if(!st.done[m.id])delete st.done[m.id];save();header();detail(id)};
+  $('detView').querySelectorAll('[data-chk]').forEach(el=>el.onchange=()=>{(st.checks[m.id]=st.checks[m.id]||{})[el.dataset.chk]=el.checked;save()});
+}
+function robList(){
+  if(!rob)return;
+  const done=robs.filter(r=>st.rdone[r.id]).length,p=robs.length?Math.round(done/robs.length*100):0;
+  $('rpct').textContent=p+'%';$('rbar').style.width=p+'%';$('rcount').textContent=`${done}/${robs.length} feitos`;
+  $('rchips').innerHTML=`<button class="chip" type="button" data-rc="all" aria-pressed="${st.rcat==='all'}">Todas</button>`+rob.categorias.map(c=>`<button class="chip" type="button" data-rc="${c.id}" aria-pressed="${st.rcat===c.id}">${esc(c.nome)}</button>`).join('')+`<button class="chip" type="button" data-rt="1" aria-pressed="${st.rtodo}">Só por fazer</button>`;
+  const cats=rob.categorias.filter(c=>st.rcat==='all'||c.id===st.rcat);
+  $('rlist').innerHTML=cats.map(c=>{
+    const ls=c.locais.filter(l=>!st.rtodo||!st.rdone[l.id]),d=c.locais.filter(l=>st.rdone[l.id]).length;
+    const meta=[...(c.locais.length?[]:[['Quantos',String(c.quantidade)]]),['Desbloqueia',c.desbloqueio],['Para contar',c.completa],['100%',c.cem],['Paga',c.pagamento],['Troféu',c.trofeu]].filter(x=>x[1]);
+    return `<article class="rcat"><div class="rhead"><h3 class="d">${esc(c.nome)}</h3>${c.locais.length?`<span class="rcount">${d}/${c.locais.length}</span>`:''}
+      <dl class="rmeta">${meta.map(m=>`<dt>${m[0]}</dt><dd>${esc(m[1])}</dd>`).join('')}</dl>
+      <details><summary>Dicas e fontes</summary><ul>${c.dicas.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><div style="margin-top:8px;font-size:12px">${c.fontes.map(f=>`<a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:var(--pink);margin-right:10px">${esc(f.title)}</a>`).join('')}</div></details></div>
+      ${ls.map(l=>`<div class="rrow ${st.rdone[l.id]?'done':''}"><div><div class="rn">${esc(l.nome)}</div><div class="rs">${esc(l.zona)} · ${esc(l.condado)}</div>
+        <div class="flags">${l.take?`<span class="tag t-yel mono">${esc(l.take)}</span>`:''}${l.seguranca?`<span class="tag t-mut">Seg. ${esc(l.seguranca)}</span>`:''}${l.codigo?`<span class="tag t-teal mono">${esc(l.codigo)}</span>`:''}</div>
+        ${l.valiosos?`<div class="rs" style="margin-top:4px">${esc(l.valiosos)}</div>`:''}${l.notas?`<div class="rs" style="margin-top:4px">${esc(l.notas)}</div>`:''}</div>
+        <button class="tick" type="button" data-rdone="${esc(l.id)}" aria-pressed="${!!st.rdone[l.id]}" aria-label="Marcar ${esc(l.nome)} como feito">${ic('check')}</button></div>`).join('')}
+      ${c.locais.length&&!ls.length?'<div class="rrow"><span class="rs">Tudo feito nesta categoria.</span></div>':''}
+      ${c.locais.length?`<div class="rrow" style="grid-template-columns:1fr"><a href="#mapa" data-maplayer="r" style="color:var(--pink);font-weight:800;font-size:13px;text-decoration:none">Ver no mapa</a></div>`:''}</article>`}).join('')
+  +(st.rcat==='all'?`<article class="rcat"><div class="rhead"><h3 class="d">Receptadores</h3><p style="margin:0;font-size:13px;color:var(--mut)">Onde vender o que roubas.</p></div>${rob.receptadores.map(f=>`<div class="fence"><b>${esc(f.nome)}</b><span>${esc(f.compra)}</span><span class="rs">${esc(f.desde)}</span><span class="rs">${esc(f.local)}</span></div>`).join('')}</article>`:'')
+  +`<p class="rs" style="margin:0">${rob.notas.map(esc).join(' ')}</p>`;
+}
+const ZONES={vc:['Vice City','Vice-Dale'],mar:['Keys e Hamlet','Mariana'],kel:['Port Gellhorn e Ambrosia','Kelly'],leo:['Waning Sands','Leonard'],all:['Toda a Leonida',null]};
+const RTYPES=[['joalharias','Joalharias'],['penhores','Penhores'],['payday','Payday'],['bancos','Bancos'],['gangs','Gangs']];
+const takeN=t=>{const n=(t||'').match(/[\d.]+/g);return n?n.map(x=>parseFloat(x)*1000):[0,0]};
+function planRoute(){
+  const z=ZONES[st.rz][1];
+  let c=robs.filter(r=>!st.rdone[r.id]&&st.rtypes.includes(r.cat)&&(!z||r.condado===z));
+  if(!c.length||!window.NCMap){st.route=[];return}
+  c.sort((a,b)=>takeN(b.take)[1]-takeN(a.take)[1]);
+  const out=[c.shift()];
+  while(out.length<st.rn&&c.length){const p=NCMap.pos(out[out.length-1]);let bi=0,bd=1e9;c.forEach((r,i)=>{const q=NCMap.pos(r),d=Math.hypot(p[0]-q[0],p[1]-q[1]);if(d<bd){bd=d;bi=i}});out.push(c.splice(bi,1)[0])}
+  st.route=out.map(r=>r.id);
+}
+function fenceFor(stops){
+  const cats=new Set(stops.map(r=>r.cat)),f=[];
+  if(cats.has('joalharias')||cats.has('penhores')||cats.has('payday')||cats.has('bancos'))f.push(st.rz==='kel'&&!cats.has('payday')&&!cats.has('bancos')?'Dunk (Port Gellhorn) — ou o Yasmani, que paga mais':'Yasmani (Little Cuba): joias e notas marcadas');
+  if(cats.has('gangs'))f.push('Tyrone (La Perle): droga das operações de gangs');
+  return f;
+}
+function planCard(){
+  const stops=(st.route||[]).map(id=>robs.find(r=>r.id===id)).filter(Boolean);
+  let lo=0,hi=0;stops.forEach(r=>{const n=takeN(r.take);lo+=n[0];hi+=n[n.length-1]});
+  const fmt=v=>'$'+Math.round(v).toLocaleString('en-US');
+  $('plan').innerHTML=`<h3 class="d">Rota de roubos</h3>
+   <div class="chips" role="group" aria-label="Zona">${Object.entries(ZONES).map(([k,v])=>`<button class="chip" type="button" data-rz="${k}" aria-pressed="${st.rz===k}">${v[0]}</button>`).join('')}</div>
+   <div class="chips" role="group" aria-label="Tipos">${RTYPES.map(([k,l])=>`<button class="chip" type="button" data-rty="${k}" aria-pressed="${st.rtypes.includes(k)}">${l}</button>`).join('')}</div>
+   <div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><span class="rs">Paragens</span><div class="step">${[4,6,8].map(n=>`<button type="button" data-rn="${n}" aria-pressed="${st.rn===n}" style="${st.rn===n?'background:var(--pink);color:var(--on);border-color:var(--pink)':''}">${n}</button>`).join('')}</div></div>
+   <button class="btn b1" type="button" id="doPlan">Planear rota</button>
+   ${stops.length?`<div>${stops.map((r,i)=>`<div class="stop"><i>${i+1}</i><div><div class="rn" style="font-size:14px">${esc(r.nome)}</div><div class="rs">${esc(r.catNome)} · ${esc(r.zona)}</div></div><span class="tag t-yel mono">${esc(r.take||'—')}</span></div>`).join('')}
+     <div class="stop" style="grid-template-columns:28px 1fr"><i style="background:var(--teal)">$</i><div><div class="rn" style="font-size:14px">Vender a seguir</div><div class="rs">${fenceFor(stops).map(esc).join(' · ')}</div></div></div></div>
+     <p class="mono" style="margin:0;color:var(--yel);font-size:14px">Saque estimado: ${fmt(lo)} – ${fmt(hi)}</p>
+     <div style="display:flex;gap:8px"><button class="btn b2" type="button" id="clrPlan">Limpar</button><a class="btn b1" href="#mapa" id="mapPlan">Ver no mapa</a></div>
+     <p class="rs" style="margin:0">Ordem por proximidade aproximada no mapa; começa pelo que paga mais. Cofres ficam de fora: dependem da carrinha blindada.</p>`:`<p class="rs" style="margin:0">Escolhe a zona e os tipos; a rota usa só o que ainda não fizeste.</p>`}`;
+  $('doPlan').onclick=()=>{planRoute();save();planCard();if(!st.route.length)$('plan').insertAdjacentHTML('beforeend','<p class="rs" style="margin:0">Nada por fazer com estes filtros.</p>')};
+  const c=$('clrPlan');if(c)c.onclick=()=>{st.route=[];save();planCard();window.NCMap&&NCMap.route(null)};
+  const m=$('mapPlan');if(m)m.onclick=()=>{setTimeout(()=>NCMap.route(st.route),60)};
+}
+function cemVal(l){
+  if(!l.auto||l.auto==='money')return +(st.cem[l.id]||0);
+  const k=l.auto.slice(5);
+  if(k==='story'){const h=all.filter(m=>m.tipo==='historia');return h.length?h.filter(m=>st.done[m.id]).length/h.length:0}
+  const cats=k.split('+');return robs.filter(r=>cats.includes(r.cat)&&st.rdone[r.id]).length;
+}
+function cemList(){
+  if(!cem)return;
+  let pct=0,full=0;
+  const rows=cem.linhas.map(l=>{const v=cemVal(l),f=Math.min(1,v/l.meta);pct+=f*l.peso;if(f>=1)full++;return{l,v,f}});
+  $('cpct').textContent=Math.round(pct)+'%';$('cbar').style.width=pct+'%';$('ccount').textContent=`${full}/35 linhas completas`;
+  const groups=[...new Set(cem.linhas.map(l=>l.grupo))];
+  const fmtv=(l,v)=>l.auto==='auto:story'?Math.round(v*100)+'%':l.auto==='money'?'$'+Math.round(v).toLocaleString('en-US'):v;
+  $('clist').innerHTML=`<p class="rs" style="margin:16px 0 0">${cem.notas.map(esc).join(' ')} As linhas "auto" contam o que marcas nas Missões e nos Roubos.</p>`+groups.map(g=>`<h2 class="d" style="font-size:24px;margin:24px 0 4px">${esc(g)}</h2>`+rows.filter(r=>r.l.grupo===g).map(({l,v,f})=>{
+    const step=l.auto==='money'?10000:1,auto=l.auto&&l.auto!=='money';
+    return `<div class="cline"><div><div class="rn" style="font-size:15px">${esc(l.nome)} ${auto?'<span class="tag t-teal" style="margin-left:4px">auto</span>':''}</div><div class="rs">${esc(l.jogo)} · meta ${l.auto==='money'?'$'+l.meta.toLocaleString('en-US'):l.auto==='auto:story'?'100%':l.meta} · peso ${l.peso}%</div></div>
+      ${auto?`<span class="mono" style="font-size:14px;color:${f>=1?'var(--teal)':'var(--ink)'}">${fmtv(l,v)}${l.auto==='auto:story'?'':' / '+l.meta}</span>`:`<div class="step"><button type="button" data-cs="${l.id}" data-d="-${step}" aria-label="Menos">−</button><input type="number" inputmode="numeric" min="0" value="${v}" data-ci="${l.id}" aria-label="${esc(l.nome)}"><button type="button" data-cs="${l.id}" data-d="${step}" aria-label="Mais">+</button></div>`}
+      <div class="bar"><i style="width:${f*100}%;${f>=1?'background:var(--teal)':''}"></i></div></div>`}).join('')).join('')
+    +`<p class="rs" style="margin:20px 0 0">${cem.fontes.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener" style="color:var(--pink);margin-right:10px">${esc(s.title)}</a>`).join('')}</p>`;
+}
+document.addEventListener('change',e=>{const i=e.target.closest('[data-ci]');if(!i)return;st.cem[i.dataset.ci]=Math.max(0,+i.value||0);save();cemList()});
+function route(){
+  const h=location.hash.slice(1),v=h.startsWith('missao-')?'det':h==='mapa'?'map':h==='roubos'?'rob':h==='cem'?'cem':'list';
+  $('listView').hidden=v!=='list';$('top').hidden=v!=='list';$('detView').hidden=v!=='det';$('mapView').hidden=v!=='map';$('robView').hidden=v!=='rob';$('cemView').hidden=v!=='cem';$('navCem').setAttribute('aria-current',v==='cem'?'page':'false');$('nav').hidden=v==='det';$('navRob').setAttribute('aria-current',v==='rob'?'page':'false');
+  $('navList').setAttribute('aria-current',v==='list'?'page':'false');$('navMap').setAttribute('aria-current',v==='map'?'page':'false');
+  if(!data)return;
+  if(v==='det'){detail(h.slice(7));scrollTo(0,0)}
+  else if(v==='map'){lastView='#mapa';window.NCMap&&NCMap.show()}
+  else if(v==='rob'){scrollTo(0,0);robList();planCard()}
+  else if(v==='cem'){scrollTo(0,0);cemList()}
+  else{lastView='#';header();list()}
+}
+document.addEventListener('click',e=>{
+  const pz=e.target.closest('[data-rz],[data-rty],[data-rn],[data-cs]');
+  if(pz){if(pz.dataset.rz)st.rz=pz.dataset.rz;else if(pz.dataset.rty){const k=pz.dataset.rty,i=st.rtypes.indexOf(k);i<0?st.rtypes.push(k):st.rtypes.splice(i,1)}else if(pz.dataset.rn)st.rn=+pz.dataset.rn;else{const id=pz.dataset.cs;st.cem[id]=Math.max(0,(+st.cem[id]||0)+(+pz.dataset.d));save();cemList();return}
+    save();planCard();return}
+  const r=e.target.closest('[data-rc],[data-rt],[data-rdone],[data-maplayer]');
+  if(r){if(r.dataset.maplayer){window.NCMap&&setTimeout(()=>{NCMap.show();NCMap.layer('r')},50);return}
+    if(r.dataset.rc){st.rcat=r.dataset.rc}else if(r.dataset.rt){st.rtodo=!st.rtodo}else{const id=r.dataset.rdone;st.rdone[id]?delete st.rdone[id]:st.rdone[id]=true}
+    save();robList();return}
+  const t=e.target.closest('[data-cap],[data-f],[data-done],#clear,#clear2');if(!t)return;
+  if(t.dataset.cap){st.cap=+t.dataset.cap;save();header();list();scrollTo(0,0)}
+  else if(t.dataset.f){active.has(t.dataset.f)?active.delete(t.dataset.f):active.add(t.dataset.f);list()}
+  else if(t.dataset.done){const id=t.dataset.done;st.done[id]?delete st.done[id]:st.done[id]=true;save();header();list()}
+  else{active.clear();$('q').value='';list()}
+});
+$('q').addEventListener('input',list);
+addEventListener('hashchange',route);
+window.NC={st,save,onPush(fn){pushRemote=fn},adopt(d){Object.assign(st,d);save(false);if(data)route()},esc,TIPO,all:()=>all,roubos:()=>robs,toggleR(id){st.rdone[id]?delete st.rdone[id]:st.rdone[id]=true;save()},toggleDone(id){st.done[id]?delete st.done[id]:st.done[id]=true;save()}};
+Promise.all([fetch('gta6-missoes.json').then(r=>r.json()),fetch('roubos.json').then(r=>r.json()),fetch('cem.json').then(r=>r.json())]).then(([j,rj,cj])=>{cem=cj;data=j;all=j.capitulos.flatMap(c=>c.missoes);rob=rj;robs=rj.categorias.flatMap(c=>c.locais.map(l=>Object.assign({kind:'r',cat:c.id,catNome:c.nome,desbloqueio:c.desbloqueio},l)));route()})
+  .catch(()=>{$('count').textContent='Não foi possível carregar as missões.'});
+}
+</script>
+<script src="map.js"></script>
+<script src="config.js"></script>
+<script type="module" src="sync.js"></script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
+</body>
+</html>

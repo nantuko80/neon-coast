@@ -1,0 +1,4715 @@
+{
+  "jogo": "Grand Theft Auto VI",
+  "versao": "1.0",
+  "atualizado": "2026-12-08",
+  "tags": {
+    "poupa-tempo": "Poupa tempo",
+    "evita-alerta": "Evita alerta",
+    "perdivel": "Não percas",
+    "geral": "Dica",
+    "falha": "Falha a missão"
+  },
+  "notas": [
+    "Dicas escritas por palavras próprias a partir dos guias ligados em cada missão.",
+    "O jogo não tem medalhas de ouro nem repetição de missões: cada missão tem 'antesDeComecar' com saves, perdíveis e pontos sem retorno.",
+    "tipo: historia | opcional | tarefa. detalhe: detalhado | resumo."
+  ],
+  "capitulos": [
+    {
+      "numero": 1,
+      "titulo": "Just Like Paradise",
+      "notas": [
+        "Dicas escritas por palavras próprias a partir dos guias indicados em cada missão.",
+        "A ordem segue o hub da VGC; o guia da Dork põe algumas missões noutra ordem e inclui missões opcionais que a VGC não lista.",
+        "Sem medalhas de ouro nem repetição de missões no jogo: o foco está no que fazer antes de começar.",
+        "detalhe='resumo' = só a informação essencial (missões opcionais sem guia próprio na VGC)."
+      ],
+      "missoes": [
+        {
+          "id": "prologue",
+          "nome": "Prologue",
+          "capitulo": 0,
+          "personagem": "Lucia",
+          "zona": "Hamlet Correctional (Vice-Dale County)",
+          "dicas": [
+            {
+              "fase": "Cela",
+              "texto": "Fala com a colega de cela mantendo L2: aparecem opções como cumprimentar, provocar ou acalmar.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Assalto",
+              "texto": "L2 para apontar ao caixa, Quadrado para ameaçar, Triângulo para apanhar o dinheiro; se te agarrarem, Quadrado para te soltares.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Salta pelos telhados com X; ser apanhada ou escapar acaba na mesma detenção, por isso não percas tempo.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "antesDeComecar": {
+            "missables": [],
+            "semRetorno": null
+          },
+          "desbloqueia": [
+            "Capítulo 1 com Jason"
+          ],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            },
+            {
+              "title": "VGC — Prologue",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-prologue-mission-walkthrough/"
+            }
+          ],
+          "tipo": "historia",
+          "escolhas": [],
+          "recompensa": null,
+          "detalhe": "detalhado",
+          "ordem": 1
+        },
+        {
+          "id": "gone-fishing",
+          "nome": "Gone Fishing",
+          "personagem": "Jason",
+          "zona": "Pelican Valley (pântano)",
+          "detalhe": "detalhado",
+          "antesDeComecar": {
+            "missables": [
+              "Dinheiro no trailer do acampamento Kingfisher (opcional, tem emboscada)"
+            ]
+          },
+          "escolhas": [
+            {
+              "escolha": "Furtividade ou matar no acampamento",
+              "consequencia": "Altera o perfil criminal de Jason"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Barco",
+              "texto": "Abranda perto de cada pacote para o Cal conseguir apanhá-lo; estão marcados no mapa.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Acampamento",
+              "texto": "Começas só com uma arma: vai agachado pela erva alta à direita e prefere derrubar inimigos a disparar.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Acampamento",
+              "texto": "Usa o Focus (L3+R3) para destacar inimigos e objetos importantes.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Resgate",
+              "texto": "Há um martelo atrás do edifício onde está o Donnie; depois da luta apanha o Zombix.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Não precisas de limpar o acampamento: basta chegar ao avião do Donnie no cais.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Gone Fishing",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "recompensa": null,
+          "desbloqueia": [],
+          "ordem": 2
+        },
+        {
+          "id": "gear-up",
+          "nome": "Gear Up",
+          "personagem": "Jason",
+          "zona": "Ammu-Nation, Key Lento",
+          "dicas": [
+            {
+              "fase": "Início",
+              "texto": "Tira o dinheiro da caixa de correio à porta de casa: as recompensas das missões chegam sempre aí.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Ammu-Nation",
+              "texto": "Qualquer arma longa serve; o modelo não faz diferença.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Emboscada",
+              "texto": "Despacha os três Kingfishers à mão: disparar chama a polícia e obriga-te a fugir dela.",
+              "tag": "evita-alerta"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Gear Up",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-gear-up-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 3
+        },
+        {
+          "id": "just-a-scratch",
+          "nome": "Just a Scratch",
+          "personagem": "Jason",
+          "zona": "Coastal Auto Care",
+          "dicas": [
+            {
+              "fase": "Oficina",
+              "texto": "A reparação é grátis só nesta missão; a cor que escolheres fica como a do carro do Jason no início do jogo.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Depois",
+              "texto": "Mais tarde podes ligar para a Coastal Auto Care e pedir reboque para reparar no local: custa dinheiro mas poupa a viagem.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "desbloqueia": [
+            "Oficina de modificações"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Just a Scratch",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-just-a-scratch-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [],
+          "recompensa": null,
+          "detalhe": "detalhado",
+          "ordem": 4
+        },
+        {
+          "id": "lab-fees",
+          "nome": "Lab Fees",
+          "personagem": "Jason",
+          "zona": "Moonstone Boutique, Key Lento",
+          "dicas": [
+            {
+              "fase": "Chegada",
+              "texto": "Junto à loja há uma estátua de baleia para digitalizar com o telemóvel (WAINK).",
+              "tag": "geral"
+            },
+            {
+              "fase": "Renda",
+              "texto": "A loja fica nas traseiras da loja de surf; liga ao Brian quando estiveres perto.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Renda",
+              "texto": "Ameaça o empregado com a arma ou espera que tire o taco: tirar-lhe o taco chega. Matá-lo alerta a polícia.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Sala dos fundos",
+              "texto": "O código é 0420: leva o dinheiro e o ácido.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Entrega",
+              "texto": "O armazém do Brian fica no fundo das Keys, código 7700. É aí que vendes droga no início do jogo.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$600 pelo correio",
+          "desbloqueia": [
+            "Armazém do Brian como receptador (fence)"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Lab Fees",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-lab-fees-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [],
+          "detalhe": "detalhado",
+          "ordem": 5
+        },
+        {
+          "id": "unwanted-attention",
+          "nome": "Unwanted Attention",
+          "personagem": "Jason",
+          "zona": "Parque de apreensão da polícia, Hamlet",
+          "dicas": [
+            {
+              "fase": "Início",
+              "texto": "Recebes o scanner da polícia: é por ele que sabes quando vêm a caminho.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Parque",
+              "texto": "Entra pelo lado esquerdo: há uma falha no topo do muro por onde o Jason trepa.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Parque",
+              "texto": "Usa o telemóvel para encontrar o carro; está num reboque e tens de soltar o cabo.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "O carro tem de chegar inteiro: se deixar de andar, a missão falha. Despistar a polícia é fácil.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fim",
+              "texto": "Passa no Pay N Spray, entrega ao Brian, tira o dinheiro do banco de trás e troca de roupa para baixar o Heat.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$150",
+          "desbloqueia": [
+            "App de scanner da polícia"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Unwanted Attention",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [],
+          "detalhe": "detalhado",
+          "ordem": 6
+        },
+        {
+          "id": "pipework",
+          "nome": "Pipework",
+          "personagem": "Jason",
+          "zona": "Casa da Mandy",
+          "antesDeComecar": {
+            "requisitos": "Precisa de quatro missões anteriores feitas",
+            "missables": [
+              "Charuto Macizo da Mandy"
+            ]
+          },
+          "dicas": [
+            {
+              "fase": "Casa da Mandy",
+              "texto": "O desentupidor está na casa de banho; depois R3 e o minijogo debaixo do lava-loiça.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Saída",
+              "texto": "Procura o charuto Macizo antes de saíres: se o deixares, perdes-o.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Geral",
+              "texto": "Não há romance possível com a Mandy, faças o que fizeres.",
+              "tag": "geral"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Pipework",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-pipework-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 7
+        },
+        {
+          "id": "hey-arnold",
+          "nome": "Hey Arnold!",
+          "personagem": "Jason",
+          "zona": "Crastenburg Hotel → Maroon Key",
+          "escolhas": [
+            {
+              "escolha": "Matar ou poupar o Arnold",
+              "consequencia": "Afeta o perfil criminal; sem outras consequências conhecidas"
+            }
+          ],
+          "desbloqueia": [
+            "Island Dreams"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Hey Arnold!",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-hey-arnold-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "dicas": [
+            {
+              "fase": "Perseguição",
+              "texto": "O Arnold está na Radar Station. Na perseguição há um Stunt Jump na ponte partida.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Perseguição",
+              "texto": "Matá-lo e destruir o carro antes de ele sair é possível, mas bem mais difícil; o normal é acabar a pé.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fim",
+              "texto": "Se o matares com arma barulhenta, sai da zona antes de a polícia chegar.",
+              "tag": "evita-alerta"
+            }
+          ],
+          "recompensa": null,
+          "detalhe": "detalhado",
+          "ordem": 8
+        },
+        {
+          "id": "island-dreams",
+          "nome": "Island Dreams",
+          "personagem": "Jason",
+          "zona": "Mergulho em naufrágio ao largo de Key Lento",
+          "escolhas": [
+            {
+              "escolha": "Arpoar o tubarão para salvar o Dobbs",
+              "consequencia": "Só muda o diálogo final"
+            }
+          ],
+          "recompensa": "$400",
+          "desbloqueia": [
+            "Mergulhos de tesouro"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Island Dreams",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "dicas": [
+            {
+              "fase": "Mergulho",
+              "texto": "L3 para nadar mais depressa, L2 para deslizar de lado. O equipamento de mergulho sai sozinho se ficares muito tempo em terra.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Naufrágio",
+              "texto": "O detetor de metais pisca a verde e acelera quando estás perto; Triângulo para apanhar. Os dobrões vendem-se ao Kenton.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Tubarão",
+              "texto": "Usa o arpão na cabeça e chega-te perto: ao longe o tiro cai.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Depois",
+              "texto": "O tesouro que ficar por apanhar pode ser recolhido mais tarde: podes voltar a este e a outros naufrágios.",
+              "tag": "geral"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 9
+        },
+        {
+          "id": "feng-shui",
+          "nome": "Feng Shui",
+          "personagem": "Jason",
+          "zona": "Casa de Jason",
+          "dicas": [
+            {
+              "fase": "Casa",
+              "texto": "Mexe a TV, a mesa, o sofá e a cadeira.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Tenebrae Lux",
+              "texto": "Nos tabuleiros, o objetivo é eliminar todas as peças; as de espinhos e as triplas destroem as planas. Se encravar, sai do jogo.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Street Trash III",
+              "texto": "Não se ganha: joga até morrer para avançar.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Feng Shui",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-feng-shui-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 10
+        },
+        {
+          "id": "lucia-errands",
+          "nome": "Recados da Lucia",
+          "tipo": "opcional",
+          "personagem": "Jason",
+          "zona": "Vários (roupa, compras, flores, colar, cabelo)",
+          "antesDeComecar": {
+            "missables": [
+              "Só disponíveis no Capítulo 1"
+            ]
+          },
+          "dicas": [
+            {
+              "fase": "Joalharia",
+              "texto": "Compra o colar; se faltar dinheiro, há lojas para assaltar por perto. O colar volta a ser usado no Capítulo 2.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Supermercado",
+              "texto": "Bastam poucos artigos até o jogo te mandar sair.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Bar da Andi",
+              "texto": "Leva o carro do Jason e guarda a roupa da Lucia na bagageira.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Resto",
+              "texto": "Flores (perto do dealer de erva) e corte de cabelo ao Jason.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Geral",
+              "texto": "Só existem no Capítulo 1: faz tudo antes de Coming Home.",
+              "tag": "perdivel"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Coming Home (recados)",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "capitulo": 1,
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 11
+        },
+        {
+          "id": "coming-home",
+          "nome": "Coming Home",
+          "personagem": "Jason",
+          "zona": "Hamlet Correctional → Rusty Anchor",
+          "antesDeComecar": {
+            "missables": [],
+            "nota": "Acaba os recados da Lucia antes, para a melhor relação inicial"
+          },
+          "dicas": [
+            {
+              "fase": "Bar",
+              "texto": "Aceita dançar com a Lucia: dá um primeiro empurrão à relação.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Bar",
+              "texto": "A lagarta da Rhonda foge para a rua: com o Focus, está num arbusto do outro lado da estrada.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Bar",
+              "texto": "Fala com o Mattia só depois de conviveres um pouco.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fim",
+              "texto": "Luta curta à mão com o D-Man; quando chegar a polícia, segue a Lucia.",
+              "tag": "geral"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Coming Home",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "escolhas": [
+            {
+              "escolha": "Aceitar ou recusar a coca do Donnie",
+              "consequencia": "Não descrita"
+            },
+            {
+              "escolha": "Dançar com a Lucia",
+              "consequencia": "Melhora a relação"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 12
+        },
+        {
+          "id": "buck-me",
+          "nome": "Buck Me",
+          "personagem": "Jason com Lucia",
+          "zona": "Banco Fleeca, Key Lento",
+          "dicas": [
+            {
+              "fase": "Banco",
+              "texto": "Não dá para abrir uma conta normal; o gerente pergunta por poupanças.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Casa",
+              "texto": "Tutorial da app Buck Me: é o sítio principal para gerir e guardar dinheiro no jogo.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$100 de depósito de boas-vindas",
+          "fontes": [
+            {
+              "title": "VGC — Buck Me",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-buck-me-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Dizer que não há poupanças ou que estão em casa do Jason",
+              "consequencia": "Não descrita"
+            }
+          ],
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 13
+        },
+        {
+          "id": "clean-up-after-donnie",
+          "nome": "Clean Up After Donnie",
+          "personagem": "Jason",
+          "zona": "Local de pesca perto de Hamlet",
+          "dicas": [
+            {
+              "fase": "Rio",
+              "texto": "No fanboat há pouca proteção: se estiveres a levar muito dano, elimina os Kingfishers depressa. Falar com eles não evita a luta.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Barraca",
+              "texto": "Lá dentro há uma sniper; chegam mais Kingfishers de barco.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Entrega",
+              "texto": "Deixa o pacote na caixa de ferramentas atrás do trailer: a partir daí podes vender droga ao Donnie, bom dinheiro no início.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$600 pelo correio",
+          "fontes": [
+            {
+              "title": "VGC — Clean Up After Donnie",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-clean-up-after-donnie-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [],
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 14
+        },
+        {
+          "id": "down-to-earth",
+          "nome": "Down to Earth",
+          "personagem": "Jason com Lucia",
+          "zona": "Brian's Marina → Bobcat Bay (hidroavião)",
+          "antesDeComecar": {
+            "missables": [
+              "Meditação na varanda na manhã seguinte (as fontes não concordam se conta para o troféu Positive Mental Attitude)"
+            ]
+          },
+          "dicas": [
+            {
+              "fase": "Marina",
+              "texto": "A lavadora funciona como arma: R2 ou R1 para disparar água.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Bobcat Bay",
+              "texto": "O negócio corre mal: mata ou incapacita os traficantes no barco.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Aterragens",
+              "texto": "Usa L2 ao aproximar da água: bater com força rebenta o avião e falha a missão. Se ficares curto, podes andar na água como barco.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Casa",
+              "texto": "Esconde a droga na máquina de lavar do barracão antes de falar com o agente de liberdade condicional.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Depois",
+              "texto": "Na manhã seguinte, faz a meditação na varanda.",
+              "tag": "perdivel"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Down to Earth",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-down-to-earth-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 15
+        },
+        {
+          "id": "clear-skies",
+          "nome": "Clear Skies",
+          "personagem": "Jason",
+          "zona": "Pistas de Southwind",
+          "dicas": [
+            {
+              "fase": "Voo",
+              "texto": "Apanha o Pilot Pete quando ele voa baixo e escolta-o até à pista.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Aterragem",
+              "texto": "Destruir o avião falha a missão: aterra com calma.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Pista",
+              "texto": "Os Final Chapter flanqueiam a tua cobertura: mata-os depressa e limpa os edifícios à esquerda.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Hangar",
+              "texto": "Mata primeiro quem está a atacar o Donnie, ou a missão falha.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Apanha uma mota e acompanha o avião do Donnie enquanto afastas os perseguidores.",
+              "tag": "geral"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Clear Skies",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-clear-skies-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 16
+        },
+        {
+          "id": "day-release",
+          "nome": "Day Release",
+          "personagem": "Jason e Lucia",
+          "zona": "Iate do Mattia → Nine1Nine e Huxley Motel (Vice City)",
+          "escolhas": [
+            {
+              "escolha": "Jetski sozinha ou com o Jason",
+              "consequencia": "Com o Jason melhora a relação"
+            },
+            {
+              "escolha": "Acertar ou não nas garrafas de champanhe",
+              "consequencia": "Só muda uma fala"
+            },
+            {
+              "escolha": "Vestido da Lucia",
+              "consequencia": "Fica desbloqueado de graça"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Day Release",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "dicas": [
+            {
+              "fase": "Iate",
+              "texto": "Faz o jetski com o Jason: melhora a relação.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Vestido",
+              "texto": "O vestido que escolheres fica desbloqueado de graça; os outros podem ser comprados depois.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Convés",
+              "texto": "Fotografa os documentos secretos para o Cal e tira a foto na proa: também ajuda a relação.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Corridas",
+              "texto": "Nas duas corridas em Vice City, o único fracasso é destruir o carro.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Clube",
+              "texto": "Ao dançar, faz os floreados com L2 quando aparecer o aviso: sobe a relação.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 17
+        },
+        {
+          "id": "clock-out",
+          "nome": "Clock Out",
+          "tipo": "opcional",
+          "personagem": "Jason",
+          "zona": "Key Lento Community Center",
+          "antesDeComecar": {
+            "missables": [
+              "Perde-se se recusares a chamada da Lucia"
+            ]
+          },
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Aceita a chamada da Lucia e vai buscá-la de carro até às 16h.",
+              "tag": "perdivel"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "capitulo": 1,
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "resumo",
+          "ordem": 18
+        },
+        {
+          "id": "building-a-life",
+          "nome": "Building a Life",
+          "personagem": "Jason com Lucia",
+          "zona": "Casa",
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Segundo a VGC, montar a mesa de café com a Lucia (QTE curto) fecha Clear Skies; a Dork lista-a como missão à parte.",
+              "tag": "geral"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "resumo",
+          "ordem": 19
+        },
+        {
+          "id": "swamped",
+          "nome": "Swamped",
+          "personagem": "Jason",
+          "zona": "Acampamento Kingfisher, Grassrivers",
+          "detalhe": "detalhado",
+          "escolhas": [
+            {
+              "escolha": "Contar ou não à Lucia sobre a reforma do Brian",
+              "consequencia": "Altera a relação"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Saída do acampamento",
+              "texto": "Não tens de matar todos, mas espera muita resistência ao sair.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Perseguição",
+              "texto": "No helicóptero, rebenta o camião quando te pedirem: elimina muitos de uma vez.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Perseguição",
+              "texto": "Cuidado com a mira: acertar na Lori falha a missão.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Barco",
+              "texto": "Se o raptor fugir de fanboat, aproxima-te noutro e salta, ou dispara contra o condutor.",
+              "tag": "geral"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Swamped",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-swamped-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "recompensa": null,
+          "desbloqueia": [],
+          "ordem": 20
+        },
+        {
+          "id": "don-gone",
+          "nome": "Don Gone",
+          "personagem": "Jason",
+          "zona": "Trailer do Donnie, Key Lento",
+          "antesDeComecar": {
+            "missables": [
+              "Revólver H&L .38 na bagageira — rebentar o carro primeiro destrói-o"
+            ]
+          },
+          "dicas": [
+            {
+              "fase": "Trailer",
+              "texto": "Tira a bandeira e recolhe cinco coisas: foto (parede ao lado da TV), roupa (gavetas ou roupeiro), horários de voo (junto ao néon Patriot), mapa (frigorífico) e documento (prateleira em frente ao frigorífico).",
+              "tag": "geral"
+            },
+            {
+              "fase": "Emboscada",
+              "texto": "Três militares do bar atacam à saída: luta parecida com a do bar, mas mais agressiva.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Carro",
+              "texto": "Tira o H&L .38 da bagageira antes de destruíres o carro.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Carro",
+              "texto": "Sai de Key Lento pela linha rosa e rebenta o carro num sítio calmo: com a lata de gasolina da traseira ou com tiros no motor.",
+              "tag": "geral"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Don Gone",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-don-gone-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 21
+        },
+        {
+          "id": "donnies-lost-drugs",
+          "nome": "Donnie's Lost Drugs",
+          "tipo": "opcional",
+          "personagem": "Jason",
+          "zona": "Barco afundado ao largo de Corsair Key",
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Vende no armazém do Brian. Algumas fontes contam-na como opcional.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$1,200 se vendido no armazém do Brian",
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [],
+          "desbloqueia": [],
+          "detalhe": "resumo",
+          "ordem": 22
+        },
+        {
+          "id": "find-the-lost-drugs",
+          "nome": "Find the Lost Drugs",
+          "tipo": "opcional",
+          "personagem": "Jason",
+          "zona": "Quatro zonas de busca",
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "As drogas encontradas vão para um receptador.",
+              "tag": "geral"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "resumo",
+          "ordem": 23
+        },
+        {
+          "id": "recalibration",
+          "nome": "Recalibration",
+          "personagem": "Jason",
+          "zona": "Loja de bebidas → casa do Cal → local de pesca",
+          "antesDeComecar": {
+            "saveManual": true,
+            "semRetorno": "Ponto sem retorno: grava num slot separado antes"
+          },
+          "dicas": [
+            {
+              "fase": "Caminho",
+              "texto": "Compra um pack de seis cervejas para o Cal na loja de bebidas.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Pesca",
+              "texto": "L2 agarra a cana, R2 lança, o stick direito atrai o peixe; na luta, stick esquerdo para resistir.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Grelhador",
+              "texto": "Vira o peixe antes de queimar.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Geral",
+              "texto": "Se a Lucia não te seguir, recarrega.",
+              "tag": "geral"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Recalibration",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-recalibration-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 24
+        },
+        {
+          "id": "tourist-trap",
+          "nome": "Tourist Trap",
+          "personagem": "Jason e Lucia",
+          "zona": "Grassrivers Visitor Center (começa na praia sul de Key Lento)",
+          "detalhe": "detalhado",
+          "antesDeComecar": {
+            "saveManual": true,
+            "semRetorno": "Prende-te a esta missão e às duas seguintes até ao Capítulo 2. Perdes o dinheiro que tens contigo, a casa do Jason e os recados da Shirley.",
+            "missables": [
+              "Recados da Shirley",
+              "Acesso à casa do Jason"
+            ],
+            "nota": "Deposita o dinheiro no banco antes"
+          },
+          "dicas": [
+            {
+              "fase": "Visitor Center",
+              "texto": "Põe o disfarce e tira o saco dos cacifos antes de desceres as escadas.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Fica sempre perto do Jason: se ele morrer, a missão falha.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Apanha munições e armas dos inimigos; usa Zombix e adrenalina quando precisares.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Cais",
+              "texto": "Com o Focus, os objetos a vermelho são inflamáveis: rebenta-os para destruir os carros.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Geral",
+              "texto": "As mortes de polícias no guião não contam para o teu perfil.",
+              "tag": "geral"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Tourist Trap",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "escolhas": [],
+          "recompensa": null,
+          "desbloqueia": [],
+          "ordem": 25
+        },
+        {
+          "id": "home-sweet-home",
+          "nome": "Home Sweet Home",
+          "personagem": "Lucia",
+          "zona": "Casa de Jason, Key Lento",
+          "dicas": [
+            {
+              "fase": "Casa",
+              "texto": "Evita o fogo à volta da casa: arder tira vida muito depressa.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Saída",
+              "texto": "Apanha as fotos junto à porta antes de saíres.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Por terra, liga à Andi e vai às escondidas até ao carro dela: dá-te um casaco único.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Por água há barcos e jetskis nas casas vizinhas, mas roubar sobe o alerta. Evita estradas abertas: há helicóptero.",
+              "tag": "evita-alerta"
+            }
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Home Sweet Home",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-home-sweet-home-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Fugir com a Andi, por água ou noutro carro",
+              "consequencia": "Com a Andi ganhas um casaco único; o resto só muda a cena"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "detalhe": "detalhado",
+          "ordem": 26
+        },
+        {
+          "id": "discharge-time",
+          "nome": "Discharge Time",
+          "personagem": "Lucia (com uma parte como Jason)",
+          "zona": "Vice City Hospital",
+          "antesDeComecar": {
+            "saveManual": true,
+            "nota": "Fecha o Capítulo 1 — faz um save manual"
+          },
+          "desbloqueia": [
+            "Capítulo 2"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Discharge Time",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-discharge-time-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "tipo": "historia",
+          "capitulo": 1,
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Cadeira de rodas",
+              "texto": "Saem inimigos de todas as portas e é fácil morrer: usa o Focus o mais possível.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Hospital",
+              "texto": "Alternas entre Jason e Lucia; protege o Jason das vagas de inimigos.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Ambulância",
+              "texto": "Dispara aos pneus: os carros desgovernam-se e batem nos outros.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": null,
+          "detalhe": "detalhado",
+          "ordem": 27
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Paradise Lost",
+      "notas": [
+        "Dicas escritas por palavras próprias a partir dos guias indicados.",
+        "Ordem: segue a Dork, que inclui tarefas e opcionais; a VGC põe Ambulance Chaser logo a seguir a What's in the Bag?.",
+        "tipo='tarefa' = objetivo da história sem missão própria; 'opcional' = trabalho extra.",
+        "Thrillbillies e Twist Wrist, Smash, Grab: a VGC não diz se são opcionais; marcadas como opcionais por virem dos trabalhos de Coffee Break."
+      ],
+      "missoes": [
+        {
+          "id": "whats-in-the-bag",
+          "nome": "What's in the Bag?",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Starlet Motel, Kelly County",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Quase só cena: lê o bilhete dentro do saco. A estátua e o disco rígido voltam a ser importantes mais tarde.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Lucia no mundo aberto"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — What's in the Bag?",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-whats-in-the-bag-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 1
+        },
+        {
+          "id": "take-care-of-jason",
+          "nome": "Take Care of Jason",
+          "capitulo": 2,
+          "tipo": "tarefa",
+          "personagem": "Lucia",
+          "zona": "Starlet Motel",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Passa pelo quarto do Jason no fim de cada dia: vai-se completando sozinha à medida que avanças.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Melhora a relação Jason–Lucia",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 2
+        },
+        {
+          "id": "overnight-charges",
+          "nome": "Overnight Charges",
+          "capitulo": 2,
+          "tipo": "tarefa",
+          "personagem": "Lucia",
+          "zona": "Receção do motel (Linda)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "O mapa na parede da receção revela Port Gellhorn no teu mapa.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Geral",
+              "texto": "Se compraste o colar no Capítulo 1, a Lucia deixa-o como garantia; recupera-lo em Behind on Payments.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 3
+        },
+        {
+          "id": "just-moved-in",
+          "nome": "Just Moved In",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Loja Alpha em frente ao motel",
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Pagar a renda ou deixar o colar como garantia",
+              "consequencia": "O colar recupera-se mais tarde em Behind on Payments"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Loja",
+              "texto": "Apanha os oito artigos (maçãs, gaze, máquina de cortar cabelo, estojo de maquilhagem, barras de proteína, sabão, bandana, refrigerante). Se faltar algum, usa o Focus.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Loja",
+              "texto": "Não precisas de pagar: basta sair com as coisas.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Loja",
+              "texto": "Não destruas o carro nem te afastes muito dele, ou tens de voltar à loja.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Motel",
+              "texto": "Levar tudo ao Jason melhora a relação.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Just Moved In",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-just-moved-in-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 4
+        },
+        {
+          "id": "girls-trip",
+          "nome": "Girls' Trip",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Quarto 10 do motel (Vicki) → Delights → caravana do Dunk",
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Ajudar a Vicki a levantar-se ou deixá-la",
+              "consequencia": "Não descrita"
+            },
+            {
+              "escolha": "'Defuse' na lavagem de carros",
+              "consequencia": "Evita a luta e dá pontos de Professional"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Motel",
+              "texto": "Os comprimidos da Vicki custam $50 e são fracos; ela devolve o dinheiro pela BuckMe mais tarde.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Lavagem de carros",
+              "texto": "Escolhe 'Defuse' nas duas vezes: evitas a luta e ganhas pontos de Professional.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Perseguição",
+              "texto": "Não destruas o carro do Dunk ou falhas. É difícil apanhá-lo antes de ele bater na carreira de tiro: deixa-o despistar-se.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Carreira de tiro",
+              "texto": "O Dunk está no cercado do fundo, à direita do edifício principal.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Bug",
+              "texto": "Se o objetivo encravar depois da cena na caravana, liga ao Dunk ou recarrega um save manual.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Girl's Trip",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-girls-trip-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 5
+        },
+        {
+          "id": "pick-up-a-gun",
+          "nome": "Pick Up A Gun",
+          "capitulo": 2,
+          "tipo": "opcional",
+          "personagem": "Lucia",
+          "zona": "Gellhorn Outfitters",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Compra uma arma ou tira uma do cacifo verde de armas.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Uma arma",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 6
+        },
+        {
+          "id": "moses",
+          "nome": "Moses",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Watkins Auto Parts",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Carro",
+              "texto": "Vai num carro sem localizador; o Moses não aceita carros com alarme.",
+              "tag": "geral"
+            },
+            {
+              "fase": "App",
+              "texto": "A WAiNK mostra se o carro tem localizador e quanto pagam por ele.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Slim Jim",
+              "texto": "Abre carros sem chave inteligente em silêncio; superdesportivos com keyless não abrem assim.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Registo",
+              "texto": "Não roubes muito perto da oficina do Moses e pinta o carro antes de o registar: o primeiro registo é grátis.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Depois",
+              "texto": "Com a app Scooter Bros, qualquer carro registado é entregue onde estiveres, desde que perto de uma estrada.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Carro pessoal registado de graça",
+          "desbloqueia": [
+            "Slim Jim",
+            "App Scooter Bros",
+            "Registo de carros roubados",
+            "Vender carros sem localizador ao Moses"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Moses",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-moses-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 7
+        },
+        {
+          "id": "new-look",
+          "nome": "New Look",
+          "capitulo": 2,
+          "tipo": "tarefa",
+          "personagem": "Lucia",
+          "zona": "Salão Pearl House",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Corta o cabelo à Lucia.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 8
+        },
+        {
+          "id": "how-do-i-look",
+          "nome": "How Do I Look?",
+          "capitulo": 2,
+          "tipo": "tarefa",
+          "personagem": "Lucia",
+          "zona": "Bargain World",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Basta uma peça de cima e uma de baixo.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 9
+        },
+        {
+          "id": "painkiller-supplier",
+          "nome": "Painkiller Supplier",
+          "capitulo": 2,
+          "tipo": "tarefa",
+          "personagem": "Lucia",
+          "zona": "—",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Espera pela chamada do Dunk; abre Slam Dunk.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Slam Dunk"
+          ],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 10
+        },
+        {
+          "id": "ambulance-chaser",
+          "nome": "Ambulance Chaser",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Celeiro perto do Starlet",
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Matar e roubar os junkies ou deixá-los ir (se a ambulância bater na árvore)",
+              "consequencia": "Não descrita"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Celeiro",
+              "texto": "Sobe as escadas das traseiras até à plataforma; também podes entrar pela porta lateral.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Perseguição",
+              "texto": "Usa a moto-quatro que está ao lado no celeiro e dispara aos pneus da ambulância.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Fim",
+              "texto": "Seja qual for o desfecho, tens de rebentar a ambulância: incendeia o combustível derramado ou atira um jerricã para a traseira e dispara.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Ambulance Chaser",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-ambulance-chaser-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 11
+        },
+        {
+          "id": "behind-on-payments",
+          "nome": "Behind on Payments",
+          "capitulo": 2,
+          "tipo": "tarefa",
+          "personagem": "Lucia",
+          "zona": "Receção do motel",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Paga $900 à Linda; não há pressa. Se deixaste o colar, voltas a tê-lo.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 12
+        },
+        {
+          "id": "slam-dunk",
+          "nome": "Slam Dunk",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Caravana do Dunk → docas",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Vigia",
+              "texto": "Espera a mudança de hora junto ao lixo; acontece sempre, comeces quando começares.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Docas",
+              "texto": "Quando a conversa correr mal, faz marcha-atrás e dá a volta: seguir em frente é morte quase certa e falha a missão.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Se o Dr. Bill fugir, estaciona, apanha-o a pé e volta a metê-lo no carro.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Encontro",
+              "texto": "Revista o corpo do Dr. Bill: tem cerca de $1,000.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": "Analgésicos para o Jason + $1,700 pela BuckMe no dia seguinte",
+          "desbloqueia": [
+            "Dunk como receptador (marca dois assaltos no dia seguinte)"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Slam Dunk",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-slam-dunk-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 13
+        },
+        {
+          "id": "daily-driver",
+          "nome": "Daily Driver",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Sucata perto do antigo edifício Trader's Union",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Sucata",
+              "texto": "Salta a vedação; podes ir às escondidas até ao carro ou entrar aos tiros.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Entrega",
+              "texto": "Leva o '82 Crawler sem danos: há bónus de $500.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": "$1,250 + $500 se o carro chegar sem danos",
+          "desbloqueia": [
+            "Garagem em Port Gellhorn",
+            "App Vice City Real Estate",
+            "Trabalhos de roubo de carros para o Moses"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Daily Driver",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-daily-driver-mission-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 14
+        },
+        {
+          "id": "breakfast-run",
+          "nome": "Breakfast Run",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Hank's Waffles, loja de bebidas e loja de usados",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Começa cerca de meio dia depois de Slam Dunk: dorme no motel para avançar o tempo.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Hank's Waffles",
+              "texto": "Ameaça também todos os clientes, ou podem atacar-te.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Lojas",
+              "texto": "Cada assalto tem cronómetro: um parceiro controla os clientes, o outro esvazia a caixa.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Duas estrelas; caminhos de terra ajudam a despistar a polícia.",
+              "tag": "evita-alerta"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Troféu Trust",
+            "Jason volta ao mundo aberto",
+            "Veículos pessoais para os dois"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Breakfast Run",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-breakfast-run-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 15
+        },
+        {
+          "id": "coffee-break",
+          "nome": "Coffee Break",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Cozinha do motel",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Compra o café de $2 na máquina para a Lucia.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Depois",
+              "texto": "Os quatro trabalhos novos fazem-se por qualquer ordem.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Depois",
+              "texto": "Meditar e treinar com o parceiro dá progresso a dobrar.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Troca livre entre Jason e Lucia",
+            "Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling, Impounded Vehicle"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Coffee Break",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-coffee-break-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 16
+        },
+        {
+          "id": "thrillbillies",
+          "nome": "Thrillbillies",
+          "capitulo": 2,
+          "tipo": "opcional",
+          "personagem": "Jason ou Lucia",
+          "zona": "Thrillbilly Mud Club",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Loja",
+              "texto": "Compra as roupas para os dois na loja de recordações; não precisas de trocar de personagem.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Mota",
+              "texto": "Aluga a Sanchez: é mais cara mas mais rápida.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Corrida",
+              "texto": "Afasta-te dos outros pilotos: um toque pode acabar a corrida. Perder não falha a missão, só paga menos.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Até $2,500 (1.º lugar)",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Thrillbillies",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-thrillbillies-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 17
+        },
+        {
+          "id": "twist-wrist",
+          "nome": "Twist Wrist, Smash, Grab",
+          "capitulo": 2,
+          "tipo": "opcional",
+          "personagem": "Jason",
+          "zona": "Com o Billy e a crew",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Emboscada",
+              "texto": "Fica perto do Billy na mota até ao ponto de emboscada.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Carrinha",
+              "texto": "Afasta-te antes de rebentar as portas: matar alguém da crew falha a missão.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Carrinha",
+              "texto": "Mantém a arma apontada ao guarda até o Billy apanhar o dinheiro.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Se perderes o Billy no monte, usa o mapa para voltar à posição dele.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$2,000 para o Jason + a mota (pela Scooter Bros)",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Twist Wrist, Smash, Grab",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 18
+        },
+        {
+          "id": "hit-avery-pawn",
+          "nome": "Hit Avery Pawn",
+          "capitulo": 2,
+          "tipo": "opcional",
+          "personagem": "Jason e Lucia",
+          "zona": "Avery Pawn",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Loja",
+              "texto": "Ameaçar os empregados pode dar-te o código do cofre da sala dos fundos.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Depois",
+              "texto": "Despista a polícia e vende o produto na caravana do Dunk.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Depende do que levares",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 19
+        },
+        {
+          "id": "hit-kingpin-bowling",
+          "nome": "Hit Kingpin Bowling",
+          "capitulo": 2,
+          "tipo": "opcional",
+          "personagem": "Jason e Lucia",
+          "zona": "Kingpin Bowling",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Compra sticky bombs para o cofre.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Assalto",
+              "texto": "Para o troféu Let's Go Bowling, leva o relógio de luxo, a caçadeira Gutterball Moreland 850 e o cofre, e foge de duas estrelas.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": "Saque, caçadeira única e relógio de luxo",
+          "desbloqueia": [
+            "Troféu Let's Go Bowling"
+          ],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 20
+        },
+        {
+          "id": "impounded-vehicle",
+          "nome": "Impounded Vehicle",
+          "capitulo": 2,
+          "tipo": "opcional",
+          "personagem": "Jason e Lucia",
+          "zona": "Parque da polícia de Port Gellhorn",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Recupera o carro pessoal da Lucia.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Dica",
+              "texto": "Usa carros roubados nos trabalhos para o teu carro pessoal não ir parar ao parque.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Carro da Lucia",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 21
+        },
+        {
+          "id": "prepare-for-vice-city",
+          "nome": "Prepare for Vice City",
+          "capitulo": 2,
+          "tipo": "tarefa",
+          "personagem": "Jason e Lucia",
+          "zona": "—",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Juntem pelo menos $15,000; o dinheiro na BuckMe conta.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Geral",
+              "texto": "O mais rápido: os dois assaltos opcionais e vender carros sem localizador ao Moses.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Checking Out (ao chegar aos $15,000)"
+          ],
+          "fontes": [
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 22
+        },
+        {
+          "id": "afternoon-delight",
+          "nome": "Afternoon Delight",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Delights, Port Gellhorn",
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "O Jason dança ou não",
+              "consequencia": "Dançar distrai a segurança mas obriga a salvar a Lucia; não dançar vai direto ao cofre. Mesmo pagamento"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Entrada",
+              "texto": "É noite de senhoras: a Lucia entra pela frente; o Jason espera que os seguranças saiam da vedação ou salta-a à esquerda da porta. Arranjar briga aqui falha a missão.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Cofre",
+              "texto": "O código é 2008 e serve nos dois caminhos. Faz barulho só depois de teres o dinheiro.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Matar os motards que te perseguem tem menos consequências do que fugir à polícia.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$10,000 pela BuckMe no dia seguinte",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Afternoon Delight",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-afternoon-delight-walkthrough-safe-code-jasons-dance-choice-and-rewards/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 23
+        },
+        {
+          "id": "checking-out",
+          "nome": "Checking Out",
+          "capitulo": 2,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Starlet Motel",
+          "antesDeComecar": {
+            "saveManual": true,
+            "semRetorno": "O Starlet deixa de ser a tua casa e receptadores como o Dunk podem desaparecer.",
+            "requisitos": "$15,000 e todas as missões principais do Capítulo 2",
+            "missables": [
+              "Receptadores do Capítulo 2 (vende tudo antes)"
+            ],
+            "nota": "Vende os bens roubados antes"
+          },
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Motel",
+              "texto": "Apanha a caçadeira em cima da cama e usa cobertura no parque.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Café",
+              "texto": "Esconde-te atrás do balcão: disparam por várias janelas. Usa analgésicos e adrenalina.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Mota",
+              "texto": "Segue o carro do Jason de perto: ficar muito para trás falha a missão.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Dispara aos pneus e motores da polícia; tiros na cabeça afetam o perfil criminal.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Bug",
+              "texto": "Se morreres na parte da mota e ficares sem marcador do Jason, recomeça a missão.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Capítulo 3"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Checking Out",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-checking-out-walkthrough/"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 24
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titulo": "Tits Ass Drug Money",
+      "notas": [
+        "Dicas escritas por palavras próprias a partir dos guias indicados.",
+        "Ordem: segue o hub da VGC. Os capítulos 3 e 4 abrem missões em ordem um pouco diferente consoante o que fazes primeiro.",
+        "Missões secundárias do Capítulo 3 citadas pela Dork (Mall Rats, Hometown Heroes, corridas do Yago, Randy's Wish List, trabalhos do Yasmani) ainda não estão incluídas."
+      ],
+      "missoes": [
+        {
+          "id": "welcome-to-vice-city",
+          "nome": "Welcome to Vice City",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Clube Jack of Hearts",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Clube",
+              "texto": "A porta da frente está fechada: dá a volta e entra pelas traseiras.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Clube",
+              "texto": "Atirar dinheiro às dançarinas (L2 + R1) é opcional.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Bayside",
+              "texto": "Estaciona no lugar marcado da garagem coberta antes de subir.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Bayside Apartments como casa",
+            "Pay 'n' Spray compra e regista carros com localizador standard"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Welcome to Vice City",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-welcome-to-vice-city-mission-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 1
+        },
+        {
+          "id": "dealers-choice",
+          "nome": "Dealer's Choice",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason (Lucia no fim)",
+          "zona": "Estúdio do Jack of Hearts",
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Cut ou Pure",
+              "consequencia": "Pure evita a luta; Cut obriga a baixar o preço ou a disparar. Sem efeito duradouro na história"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Tyrone",
+              "texto": "Escolhe Pure: os compradores aceitam sem problemas.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Entrega",
+              "texto": "Com Pure podes pedir ao comprador que se despache na inspeção.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Despista polícia ou gangue e leva o Dre'Quan ao marcador.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Dealer's Choice",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-dealers-choice-walkthrough-should-you-choose-cut-or-pure/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 2
+        },
+        {
+          "id": "meet-the-heders",
+          "nome": "Meet the Heders",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Lucia e Jason",
+          "zona": "Apartamento → restaurante → docas",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Jantar",
+              "texto": "Pede Surf N Turf: pequeno bónus de relação.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Docas",
+              "texto": "O contentor certo é o SCOOP amarelo no topo da pilha do meio; os outros não contam.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Cadeado",
+              "texto": "Mantém R2 com o indicador na zona marcada (ou deixa acabar sozinho).",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Segue o camião de mota, salta para cima, entra no carro e sai de marcha-atrás.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Cut-off Tool: abre contentores SCOOP por todo o mapa"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Meet the Heders",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-meet-the-heders-walkthrough-find-and-open-the-scoop-container/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 3
+        },
+        {
+          "id": "dubious-provenance",
+          "nome": "Dubious Provenance",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Evelyn Andrews Antiques, Capri",
+          "antesDeComecar": {
+            "missables": [
+              "Se recusares a primeira proposta e não voltares a contactá-lo, os objetivos desaparecem no fim do Capítulo 3"
+            ]
+          },
+          "escolhas": [
+            {
+              "escolha": "Matar ou poupar o Halifax no fim",
+              "consequencia": "Matar pesa muito no perfil criminal; poupar dá a recompensa completa"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Avaliação",
+              "texto": "Aceita a proposta do Halifax e não dispares contra ele aqui; deixa um relógio como garantia.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Espera",
+              "texto": "É preciso passar tempo no jogo: faz outras missões ou dorme.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Antiquário",
+              "texto": "Sobe pelas traseiras, salta para o telhado baixo e entra pela janela acima do ar condicionado; procura na gaveta da secretária a norte.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Motel",
+              "texto": "Confia no Halifax: é o que abre a terceira parte.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Perseguição",
+              "texto": "Com a Lucia, Focus e tiro na perna, ou placagem com R2 se estiveres perto.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Relógio Crowex Octaine 'Bobby Ambrose' + cerca de $2,500 em dinheiro e joias + Vapid '32 Hustler",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Dubious Provenance",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-dubious-provenance-walkthrough-should-you-trust-halifax/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 4
+        },
+        {
+          "id": "mami-knows-best",
+          "nome": "Mami Knows Best",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Escritório da Mia → casa em Hamlet",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Piscina",
+              "texto": "O jacaré ataca a Mia: Focus e dispara às zonas vermelhas, depressa. Se ele a apanhar, a missão falha.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Escavadora",
+              "texto": "O telhado e as partes soltas arrancam-se facilmente; continua até o objetivo mudar.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Mami Knows Best",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-mami-knows-best-mission-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 5
+        },
+        {
+          "id": "south-leonida-real-estate",
+          "nome": "South Leonida Real Estate",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Escritório da Mia em Hamlet (nota na porta)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Início",
+              "texto": "Abre alguns dias de jogo depois de Mami Knows Best.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Casa",
+              "texto": "Limpa primeiro o quintal e depois a frente da casa; no fim, dispara contra o Viper.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "A Mia envia $2,000 muitos dias de jogo depois",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "The Droid Guy — South Leonida Real Estate",
+              "url": "https://thedroidguy.com/gta-6-south-leonida-real-estate-mission-1296281"
+            },
+            {
+              "title": "MetaForge — South Leonida Real Estate",
+              "url": "https://metaforge.app/gta-6/gta-6-south-leonida-real-estate-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 6
+        },
+        {
+          "id": "tyrone",
+          "nome": "Tyrone",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "Prédio do Tyrone em La Perle (marcador TR)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Bate à porta no segundo piso e pede pelo Tyrone; o resto é conversa.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Tyrone como comprador de droga"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Tyrone",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-tyrone-mission-walkthrough-where-to-find-tyrone/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 7
+        },
+        {
+          "id": "here-kitty-kitty",
+          "nome": "Here, Kitty Kitty",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "Apartamento do Charles → acampamento em La Perle",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Apartamento",
+              "texto": "Paga $20 ao homem à porta ou arromba; os dois caminhos levam ao mesmo sítio.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Acampamento",
+              "texto": "Usa os punhos com os moradores: disparar chama a polícia.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Fim",
+              "texto": "Não saltes atrás do Charles: desce pelas escadas e revista o corpo.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Tyrone como receptador",
+            "Laboratórios Kitty Litter"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Here, Kitty Kitty",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-here-kitty-kitty-mission-walkthrough-how-to-find-charles/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 8
+        },
+        {
+          "id": "kitty-litter-labs",
+          "nome": "Kitty Litter Labs",
+          "capitulo": 3,
+          "tipo": "opcional",
+          "personagem": "Jason",
+          "zona": "20 laboratórios por Vice City",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Encontrar",
+              "texto": "Procura fumo roxo, carrinhas Spin On This e grafitis de gato roxo.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Destruir",
+              "texto": "Trata dos guardas, encontra o equipamento químico e dispara-lhe ou rebenta-o.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Dica",
+              "texto": "Granadas ou sticky bombs são rápidas mas matam o cozinheiro; matar civis pesa no perfil.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Dica",
+              "texto": "O código do North Balsero Lockup é 1999.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Progresso",
+              "texto": "Bastam 15 dos 20 para abrir Spin On This.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": "Dinheiro; a cadeia completa dá uma SMG dourada única",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Kitty Litter labs",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 9
+        },
+        {
+          "id": "spin-on-this",
+          "nome": "Spin On This",
+          "capitulo": 3,
+          "tipo": "opcional",
+          "personagem": "Jason",
+          "zona": "Diner perto de Grayson (Lummox County)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Equipa-te antes de chegar ao diner: a missão põe-te logo no carro do Tyrone.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Motel",
+              "texto": "O laboratório está por baixo da lavandaria; a chave do rececionista abre o alçapão.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Rocky",
+              "texto": "Cai mesmo com tiros nos membros, mas um tiro na cabeça é o mais rápido.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": "$10,000 + troféu Spin On This!",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "GTABase — Spin On This",
+              "url": "https://www.gtabase.com/gta-6/strangers/spin-on-this"
+            },
+            {
+              "title": "itemlevel — Spin on This",
+              "url": "https://itemlevel.net/?p=274560"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 10
+        },
+        {
+          "id": "car-service",
+          "nome": "Car Service",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Chop shop em Vice City (mensagem do Raul)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Há um carro perto com uma K17 com silenciador e granadas flash na bagageira: leva a pistola.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Aproximação",
+              "texto": "Sobe à carrinha branca para chegar ao telhado e observar a entrada.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Roubo",
+              "texto": "O Schafter V12 está na zona coberta ao meio; confirma com a WAINK.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Limpar os guardas facilita a saída; não danifiques demasiado o carro. Deixa o cão em paz: atacá-lo pesa no perfil.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$3,000",
+          "desbloqueia": [
+            "Randy como comprador de carros"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Car Service",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-car-service-walkthrough-how-to-steal-the-schafter-v12/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 11
+        },
+        {
+          "id": "top-billing",
+          "nome": "Top Billing",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Lucia (Jason no fim)",
+          "zona": "Jack of Hearts",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Perseguição",
+              "texto": "O comboio bloqueia sempre a Roxy: não há forma de evitar, segue em frente.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Festa",
+              "texto": "Deixa sair o cão da Jacki na cozinha para a distrair; espera que o Kaamal se levante antes de o derrubar.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Jason",
+              "texto": "Corta a luz na caixa elétrica verde da esquina (interruptor do lado esquerdo).",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Top Billing",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-top-billing-walkthrough-how-to-complete-the-mission-and-rewards/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 12
+        },
+        {
+          "id": "boobie-time",
+          "nome": "Boobie Time",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "Jack of Hearts",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Recolhas",
+              "texto": "Na segunda paragem, buzina com o stick esquerdo.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Jetski",
+              "texto": "Dispara aos ladrões cedo para evitar o tiroteio às voltas no beco sem saída.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Yasmani como contacto (paga mais por joias e notas marcadas)",
+            "Trabalhos de joalharia do Yasmani"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Boobie Time",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-boobie-time-walkthrough-how-to-complete-the-mission-and-rewards/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 13
+        },
+        {
+          "id": "first-impressions",
+          "nome": "First Impressions",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Garagem em Waxman Island",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Garagem",
+              "texto": "O código do teclado é 2404.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Perseguição",
+              "texto": "Dispara aos pneus e motores; munição infinita nesta parte. Tiros nas pernas travam os agentes a pé.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Concentra-te em conduzir; salta a ponte levantada para Rialto Islands.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Troca",
+              "texto": "Rebenta o carro na garagem e muda para a carrinha.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$3,000",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — First Impressions",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-first-impressions-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 14
+        },
+        {
+          "id": "caught-slipping",
+          "nome": "Caught Slipping",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Bayside Apartments",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Ladrões",
+              "texto": "Focus e tiro baixo às pernas; matar não falha a missão mas pesa no perfil.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Ladrões",
+              "texto": "Se o segundo fugir, emboscará o Jason numa loja de penhores: acaba lá.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Caught Slipping",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-caught-slipping-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 15
+        },
+        {
+          "id": "crosstown-traffic",
+          "nome": "Crosstown Traffic",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Courtyard Bar (Lucia) ou estaleiro de La Perle (Jason)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Barcos",
+              "texto": "Usa os caminhos de terra junto ao rio; não deixes fugir os barcos nem caias à água.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Metro",
+              "texto": "Um carro ou trotinete ajuda a apanhar o comboio.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Comboio",
+              "texto": "Carrega no botão de paragem de emergência antes da estação seguinte.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Barco",
+              "texto": "Antes do tiroteio, procura uma espingarda e colete nos bancos de trás.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Guarda Costeira",
+              "texto": "Mata os condutores dos jetskis e barcos; no helicóptero, aponta ao piloto pelo para-brisas.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": "$3,000",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Crosstown Traffic",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-crosstown-traffic-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 16
+        },
+        {
+          "id": "credit-check",
+          "nome": "Credit Check",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Base do Raul",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Preparação",
+              "texto": "Tira o Dye Pack Jammer da secretária do Karim e as sticky bombs; a máscara não faz diferença.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fleeca 1",
+              "texto": "Põe a máscara antes de entrar e ameaça os guardas primeiro.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Fleeca 2",
+              "texto": "Deixa o parceiro no carro; Snap Gun na porta e pede ao caixa o código do cofre.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fleeca 3",
+              "texto": "Quando um saco encher, troca de personagem ou atira-o ao parceiro. Salta o cofre grande: não compensa o risco.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Manda o parceiro por outro lado para dividir a polícia.",
+              "tag": "evita-alerta"
+            }
+          ],
+          "recompensa": "$6,000 + Dye Pack Jammer",
+          "desbloqueia": [
+            "Assaltos a bancos e lojas Payday Loans"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Credit Check",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-credit-check-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 17
+        },
+        {
+          "id": "steal-the-zorrusso",
+          "nome": "Steal the Zorrusso for Randy",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason ou Lucia",
+          "zona": "Hathaway Apartments, Ocean Beach",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Telemóvel",
+              "texto": "Instala o key cloner (última opção) antes de chegares ao carro.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Garagem",
+              "texto": "O Zorrusso está no piso térreo, lado este; com a barra rosa, move o stick direito na direção indicada.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Viagem",
+              "texto": "Localizador avançado: andar devagar enche a barra e a polícia descobre-te. Conduz com cuidado para o bónus.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": "$21,250 + $10,000 se o carro chegar em bom estado",
+          "desbloqueia": [
+            "Key cloner",
+            "Lista de desejos do Randy (troféu Supply and Demand)"
+          ],
+          "fontes": [
+            {
+              "title": "eGamers — Steal the Zorrusso for Randy",
+              "url": "https://egamers.io/gta-6-steal-the-zorrusso-for-randy-full-mission-guide-tracker-tips-and-reward/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 18
+        },
+        {
+          "id": "sinfrontera-national-bank",
+          "nome": "Sinfrontera National Bank",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Lucia e Jason",
+          "zona": "Banco Sinfrontera, Tequesta",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Banco",
+              "texto": "Evita elevadores e zonas restritas; se um guarda te parar, acalma-o e volta para o Jason.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Inspeção",
+              "texto": "Com o Focus, mantém o botão de inspeção: câmaras, homem de fato rosa, dois guardas, painel de segurança e, se preciso, os funcionários do balcão.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Sinfrontera National Bank",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-sinfrontera-national-bank-walkthrough-how-to-scope-out-the-bank/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 19
+        },
+        {
+          "id": "security-expert",
+          "nome": "Security Expert",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Waning Sands",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Casa",
+              "texto": "Passa devagar de carro para ver os guardas e estaciona perto.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Entrada",
+              "texto": "Espera que um guarda saia pela porta das traseiras; usa o Focus para os seguir.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Saída",
+              "texto": "Leva a Nicole sempre colado ao Jason para não disparar o alarme.",
+              "tag": "evita-alerta"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Nicole como especialista para The Cartel Heist"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Security Expert",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-security-expert-mission-walkthrough-how-to-find-and-rescue-nicole/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 20
+        },
+        {
+          "id": "ride-or-die",
+          "nome": "Ride or Die",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "Jack of Hearts → loja Eris",
+          "antesDeComecar": {
+            "nota": "Só com o Jason: com a Lucia a missão fica bloqueada"
+          },
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Ténis",
+              "texto": "O mais fácil é tirá-los do saco na sala de pausa do último piso. O revendedor pede mais de $1,000: não vale.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Ténis",
+              "texto": "Se roubares o casal e te virem ou denunciarem, a missão falha.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Dá guinadas para tirar o homem do capô e sai da zona vermelha.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Ride or Die",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-ride-or-die-walkthrough-where-to-find-the-dwnply-sneakers-and-get-them-for-free/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 21
+        },
+        {
+          "id": "company-property",
+          "nome": "Company Property",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Skeeter's, Hamlet",
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Quanta carga salvas",
+              "consequencia": "Define as cargas explosivas em Hidden Charges (toda = 3 cargas + bónus Professional)"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Hangar",
+              "texto": "Apanha a espingarda e os medicamentos em frente à entrada antes de lutar; usa adrenalina à vontade.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Hangar",
+              "texto": "Se o Pete morrer ou fugir, a missão falha.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Carga",
+              "texto": "Na metralhadora, destrói primeiro quem vem logo atrás e recarrega quando não há ninguém colado.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Aterragem",
+              "texto": "Aterra no campo colorido à direita do rio, com L2 para travar.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Company Property",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-company-property-walkthrough-how-to-save-the-weapons-cargo/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 22
+        },
+        {
+          "id": "the-missing-link",
+          "nome": "The Missing Link",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Lucia (Jason no interrogatório)",
+          "zona": "Sloppy Molly's, Watson Bay",
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Pôr o Monty em terra ou largá-lo na piscina",
+              "consequencia": "Mantê-lo vivo dá o bónus Professional"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Início",
+              "texto": "Vai só com a Lucia.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Tiroteio",
+              "texto": "Depois de derrubar o Monty e o primeiro inimigo, volta à sala das fotos e apanha a pistola dele.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Interrogatório",
+              "texto": "Não baixes o Monty até ao fundo da água: morre e perdes o bónus Professional.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Pistola única do Monty",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — The Missing Link",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 23
+        },
+        {
+          "id": "safe-word",
+          "nome": "Safe Word",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Base do Raul, Stockyard",
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Participar mais ou sair na cena da piscina",
+              "consequencia": "Participar mexe na relação"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Camião",
+              "texto": "Abranda na barreira da ilha: atravessá-la pode chamar a polícia.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Mansão",
+              "texto": "O comando do cofre está na gaveta esquerda da secretária do Gil; o cofre está atrás de um quadro grande.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Bate com o cofre nos perseguidores, mas evita ciclistas e lápides do cemitério (perfil criminal).",
+              "tag": "geral"
+            },
+            {
+              "fase": "Treino",
+              "texto": "Os minijogos do cofre repetem-se na base do Raul à vontade: treina antes do golpe.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Kalinga .50 do Gil + $1,500",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Safe Word",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-safe-word-mission-walkthrough-how-to-steal-the-practice-safe/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 24
+        },
+        {
+          "id": "cooties",
+          "nome": "Cooties",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Crosstown (Dre'Quan)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Gravação",
+              "texto": "Um murro chega para o assediador.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Focus e tiro aos pneus; não destruas o carro nem deixes um Dimez ser projetado num acidente.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Taco único da Bae-Luxe",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Cooties",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-cooties-mission-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 25
+        },
+        {
+          "id": "hidden-charges",
+          "nome": "Hidden Charges",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason (e Lucia se pedires)",
+          "zona": "Base de Stockyard (Karim)",
+          "antesDeComecar": {
+            "nota": "O número de cargas depende da carga salva em Company Property"
+          },
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Escolha",
+              "texto": "Pede ajuda à Lucia: é mais rápido e melhora a relação.",
+              "tag": "poupa-tempo"
+            },
+            {
+              "fase": "Torre Este",
+              "texto": "A mais fácil: elevador do prédio a oeste (heliporto), passadiço e subida.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Torre Oeste",
+              "texto": "A mais difícil: os trabalhadores denunciam-te quase logo.",
+              "tag": "evita-alerta"
+            }
+          ],
+          "recompensa": "Cada carga dá mais tempo no golpe (cerca de 11 minutos com as três)",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Hidden Charges",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-hidden-charges-walkthrough-how-to-plant-all-three-explosives/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 26
+        },
+        {
+          "id": "bricked-up",
+          "nome": "Bricked Up",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Venture Apartments, Rockridge",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Estaciona fora da zona vermelha e, se quiseres, deixa um carro de fuga atrás do prédio.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Rusga",
+              "texto": "Apanha o saco vermelho perto da ponta da mesa antes de saíres da primeira sala.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Rusga",
+              "texto": "Os agentes têm colete: Focus para tiros na cabeça. Se o elevador encravar, mantém o botão para abrir.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Vai pela autoestrada: a polícia demora mais a montar bloqueios.",
+              "tag": "evita-alerta"
+            }
+          ],
+          "recompensa": "Bónus de $3,500 se levares o saco do Boobie",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Bricked Up",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-bricked-up-walkthrough-how-to-get-the-bonus-reward-in-bricked-up/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 27
+        },
+        {
+          "id": "the-cartel-heist",
+          "nome": "The Cartel Heist",
+          "capitulo": 3,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Base do Raul, Stockyard",
+          "antesDeComecar": {
+            "saveManual": true,
+            "nota": "Final perfeito: 10 maços antes do alarme → a Nicole sobrevive e recebes $150,000"
+          },
+          "escolhas": [
+            {
+              "escolha": "Todos os 10 maços antes do alarme ou não",
+              "consequencia": "Perfeito: $150,000 e a Nicole vive. Fuga de emergência: $100,000 e a morte dela está no guião"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Faz um save manual na sala de planeamento: sem ele o final perfeito fica decidido.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Banco",
+              "texto": "Derruba primeiro o guarda escondido à esquerda do balcão; impede quem tente sair.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Lex",
+              "texto": "Só o derrubes depois da mensagem de segurança desativada, ou dispara o alarme.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Cofre",
+              "texto": "Ajustes pequenos na broca; na câmara, vira à direita antes do gancho dourado.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Dinheiro",
+              "texto": "Apanha os 10 maços grandes antes do alarme; ignora as notas soltas. Falhar um não tem volta: recarrega.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": "$150,000 (perfeito) ou $100,000 + troféu Break the Bank",
+          "desbloqueia": [
+            "Capítulo 4"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — The Cartel Heist",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 28
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titulo": "Vice City, Baby",
+      "notas": [
+        "Dicas escritas por palavras próprias a partir dos guias indicados.",
+        "Ordem: segue a FinalBoss (inclui as missões sem guia na VGC); Watch It ficou junto às missões do Dre'Quan.",
+        "As missões da preparação do aeroporto (Making Gainz a Dirty Work, Child's Play, Power Play, Close Surveillance, Headliners) só têm um guia como fonte.",
+        "Pay Abe's Fee e as missões de Pilot Pete citadas pela Dork ainda não estão incluídas."
+      ],
+      "missoes": [
+        {
+          "id": "ocean-beach",
+          "nome": "Ocean Beach",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Bayside → Y Hotel",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Hotel",
+              "texto": "Deixa o carro ao valet na entrada e fala com a Valentina à direita do lobby.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Suite",
+              "texto": "Quarto 701, ao fundo do corredor do 7.º piso; o roupeiro é opcional.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Varanda",
+              "texto": "Leva dois copos de champanhe da bancada e dá um à Lucia.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Roupas novas a partir do Capítulo 4",
+            "Santino como contacto"
+          ],
+          "fontes": [
+            {
+              "title": "VGC — Ocean Beach",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 1
+        },
+        {
+          "id": "another-life",
+          "nome": "Another Life",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Flashback na antiga casa",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Missão de história sem combate: atende o telefone, vai buscar o Tomas e interage com os objetos até ele acalmar; depois liga o rádio e dança.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Another Life",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 2
+        },
+        {
+          "id": "pool-day",
+          "nome": "Pool Day",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "Y Hotel, Washington Beach",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Bar",
+              "texto": "Pede o Tequila Sunrise no bar à direita da piscina.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Eddie",
+              "texto": "O Eddie interrompe no regresso: acaba a conversa e só depois leva a bebida à Lucia.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Piscina",
+              "texto": "A Lucia quer que olhes para três grupos antes de ir para a praia.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [
+            "Company Cars e Lawyer Up (chamada da Valentina)",
+            "Festa do Eddie (opcional, por mensagem)"
+          ],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 3
+        },
+        {
+          "id": "company-cars",
+          "nome": "Company Cars",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Y Hotel (Santino) → Status Auto Imports",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Início",
+              "texto": "Mesmo com cadeado no objetivo, podes falar com o Santino.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Stand",
+              "texto": "Escolhe um carro para cada um entre os cinco: senta-te ao volante e confirma.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Corrida",
+              "texto": "Cuidado com o camião a bloquear a estrada perto do fim; perder ou riscar o carro não tira nada.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Dois carros grátis + melhoria da garagem",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Company Cars",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 4
+        },
+        {
+          "id": "lawyer-up",
+          "nome": "Lawyer Up",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason ou Lucia",
+          "zona": "Lucretia Law Group",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Sem combate: rececionista, Sandy ao fundo do piso térreo e escadas até ao escritório do Abe.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Lawyer Up",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-lawyer-up-mission-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 5
+        },
+        {
+          "id": "heavy-lifting",
+          "nome": "Heavy Lifting",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Armazém em Crosstown → casa-barco do Raul",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Ginásio",
+              "texto": "Lucia: muda de roupa no cacifo marcado do balneário (não nos do lobby) e revista a mochila da Raina antes de sair.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Solário",
+              "texto": "O Nate está na segunda sala à direita: usa a cinta do chão e a cama de bronzear para o prender; lê as mensagens no telemóvel.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Seguimento",
+              "texto": "Mantém o indicador branco; amarelo é perto demais e, se continuares, falhas.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Heavy Lifting",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-heavy-lifting-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 6
+        },
+        {
+          "id": "party-hard",
+          "nome": "Party Hard",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Terminal privado do aeroporto",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Escolta",
+              "texto": "Para numa loja em Little Cuba para a bebida do Andrés.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Emboscada",
+              "texto": "Espera o aviso para desarmar o atacante; limpa cada sala antes de avançar para apanhar armas.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Lucia",
+              "texto": "Com o Focus sem apontar vês atiradores através das paredes; usa a pistola com silenciador. Ser descoberta não falha, mas fica difícil.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Helicóptero",
+              "texto": "Salta para os patins quando descolar e segue os avisos.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Party Hard",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-party-hard-mission-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 7
+        },
+        {
+          "id": "photo-shoot",
+          "nome": "Photo/Shoot",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Prédio em Tequesta (Dre'Quan)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Fotos",
+              "texto": "Câmara com cima no D-pad e R2; se o enquadramento sumir, espera nova pose.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Perseguição",
+              "texto": "O carro alvo não leva dano: não gastes balas.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Cash City",
+              "texto": "Usa os carros debaixo do viaduto como cobertura: há inimigos de todos os lados.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$6,000 + variantes W-10 da Roxy e da Bae-Luxe",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Photo/Shoot",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-and-get-all-rewards/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 8
+        },
+        {
+          "id": "watch-it",
+          "nome": "Watch It",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "Joalharia → parque de estacionamento",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Telhado",
+              "texto": "Fica junto ao Dre'Quan quando começar a luta.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Tiroteio",
+              "texto": "Foge dos carros a arder: se o Dre'Quan não sair a tempo, morre e falhas.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Roupa",
+              "texto": "A escolha na Nola não muda nada.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Watch It",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-watch-it-mission-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 9
+        },
+        {
+          "id": "bad-driver",
+          "nome": "Bad Driver!",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "—",
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Poupar ou não o Felipe",
+              "consequencia": "Não descrita nas fontes consultadas"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Faz esta antes de Power Play, ou perdes o desfecho do Felipe.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            },
+            {
+              "title": "Dork — GTA 6 walkthrough",
+              "url": "https://readdork.com/gaming/gta-6-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 10
+        },
+        {
+          "id": "making-gainz",
+          "nome": "Making Gainz",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Sala de planeamento → Ajax Gym",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Ginásio",
+              "texto": "Podes usar a bicicleta grátis do lado oposto da piscina e recusar a oferta do Nate.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fim",
+              "texto": "Usa o intercomunicador da sala do Raul.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 11
+        },
+        {
+          "id": "cash-injections",
+          "nome": "Cash Injections",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Com o Nate, Ocean Beach",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Dá a volta à traseira do carro do Nate e escolhe abrir a bagageira para levar o pacote.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 12
+        },
+        {
+          "id": "amateur-hour",
+          "nome": "Amateur Hour",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Ajax Gym (Cisco)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Fica no carro enquanto a Lucia fala com a equipa e dá o sinal; deixa a discussão do Cisco com o realizador correr.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 13
+        },
+        {
+          "id": "dirty-work",
+          "nome": "Dirty Work",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Ponto de observação em frente ao quarto da Raina",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Com os binóculos, tira as fotos pedidas e volta ao Jason.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 14
+        },
+        {
+          "id": "too-much-baggage",
+          "nome": "Too Much Baggage",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "Aeroporto de Vice City",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Reconhecimento",
+              "texto": "Olha para cada caixa branca até ficar verde.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Bagagem",
+              "texto": "Mantém para carregar a força e larga pouco antes da marca: a barra continua a andar.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Escuta",
+              "texto": "Última porta dupla à esquerda, porta azul da segurança, casa de banho à direita: atrás da sanita.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Too Much Baggage",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-too-much-baggage-mission-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 15
+        },
+        {
+          "id": "adventures-in-babysitting",
+          "nome": "Adventures in Babysitting",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "The Vault",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Clube",
+              "texto": "Podes pedir qualquer bebida; o 'doce' do Andrés não muda nada.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Ataque",
+              "texto": "Evita matar civis: pesa muito no perfil criminal.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Helicóptero",
+              "texto": "Com o lança-rockets, espera o alvo ficar vermelho antes de disparar.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Adventures in Babysitting",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-adventures-in-babysitting-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 16
+        },
+        {
+          "id": "fresh-evidence",
+          "nome": "Fresh Evidence",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "Jack of Hearts → mansão do Dante Fresh, Starfish Island",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Entrada",
+              "texto": "Espera pela noite. Se o guarda do ginásio der o alarme, a missão falha.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Mansão",
+              "texto": "Esconde o guarda no armário, usa a Snap Gun e tira o cartão da mesa de cabeceira esquerda. Evita o tigre.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Piscina",
+              "texto": "Atira uma garrafa do bar para a esquerda dos dois guardas.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Tigre",
+              "texto": "Atira carne crua do frigorífico para longe do elevador.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Puzzle",
+              "texto": "Pedra-papel-tesoura decide quem resolve a porta; a solução está noutro guia da VGC.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Fresh Evidence",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-walkthrough-how-to-complete-the-puzzle/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 17
+        },
+        {
+          "id": "childs-play",
+          "nome": "Child's Play",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Complexo do Gustavo",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Resgate",
+              "texto": "Usa os sacos empilhados e o empilhador como cobertura; fica com o Rafa até o Jason e o Andrés chegarem.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Depois",
+              "texto": "Muda para a Lucia assim que aparecer a ampulheta de Pick up Shayna.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 18
+        },
+        {
+          "id": "pick-up-shayna",
+          "nome": "Pick up Shayna",
+          "capitulo": 4,
+          "tipo": "tarefa",
+          "personagem": "Lucia",
+          "zona": "—",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Tem tempo limitado: faz logo a seguir a Child's Play.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 19
+        },
+        {
+          "id": "power-play",
+          "nome": "Power Play",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Edifício de serviços",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Faz Bad Driver! primeiro.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Plano",
+              "texto": "Fotografa o quadro branco quando o Raul pedir.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Obra",
+              "texto": "Põe os cones quando te mandarem e fica com o Kordell; usa as paredes entre pisos como cobertura.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Alarme",
+              "texto": "Se disparar, sai por onde entraste, despista a polícia e volta à sala de planeamento.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 20
+        },
+        {
+          "id": "close-surveillance",
+          "nome": "Close Surveillance",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "Seguir Nate e Francisco",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Drone",
+              "texto": "Voa até à terceira varanda do lado que o Karim indicar; põe câmaras junto à estante e no quarto e recua quando alguém entra.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 21
+        },
+        {
+          "id": "delivery-method",
+          "nome": "Delivery Method",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason",
+          "zona": "Aeroporto (disfarçado de estafeta)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Receção",
+              "texto": "Espera que a rececionista saia antes de ir ao computador; depois puxa o alarme de incêndio atrás do balcão.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Base de dados",
+              "texto": "2.º piso, escritório do fundo à esquerda: tens pouco mais de um minuto antes da polícia.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Sai depressa enquanto o pessoal está no ponto de encontro.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Delivery Method",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-delivery-method-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 22
+        },
+        {
+          "id": "team-building",
+          "nome": "Team Building",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Ajax Gym (Kordell)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Jaula",
+              "texto": "Não ataques sem parar: bloqueia, esquiva e contra-ataca nas aberturas; aproveita os avisos de contra-ataque.",
+              "tag": "poupa-tempo"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Team Building",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-team-building-walkthrough-how-to-beat-the-cage-fight/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 23
+        },
+        {
+          "id": "fully-catered",
+          "nome": "Fully Catered",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason ou Lucia",
+          "zona": "Aeroporto de Vice City",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Entrada",
+              "texto": "Evita a entrada restrita: dá a volta pela direita e sobe ao telhado por uma zona baixa.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Camião",
+              "texto": "Desce do lado esquerdo do camião do meio (menos trabalhadores), Slim Jim no Plane & Simple e arranca depressa.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "VGC — Fully Catered",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-fully-catered-walkthrough/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 24
+        },
+        {
+          "id": "headliners",
+          "nome": "Headliners",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "VYB (Dre'Quan)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Concerto",
+              "texto": "A Lucia trata do som e o Jason da lista à porta: segue cada aviso de Admitir/Recusar.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fim",
+              "texto": "Persegue o DWNPLY com os avisos de luta.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 25
+        },
+        {
+          "id": "vcia-takedown",
+          "nome": "VCIA Takedown",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Sala de planeamento do Raul",
+          "antesDeComecar": {
+            "saveManual": true,
+            "nota": "Save num slot separado antes de Start the Airport Heist"
+          },
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Só arranca o golpe com a preparação feita e um save manual num slot separado.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Terminal",
+              "texto": "Derruba a Janice na casa de banho das bagagens e volta com o uniforme dela.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Pista",
+              "texto": "Na contagem de cinco minutos, usa o equipamento como cobertura contra os snipers.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "$250,000 pela BuckMe + troféu Hi-Jacked",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            },
+            {
+              "title": "GamingDeputy — VCIA Takedown",
+              "url": "https://www.gamingdeputy.com/france/gta-6-vcia-takedown-soluce/"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 26
+        },
+        {
+          "id": "sunset",
+          "nome": "Sunset",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Y Hotel (Santino) → casa-barco do Raul",
+          "antesDeComecar": {
+            "saveManual": true,
+            "semRetorno": "Segundo a gamertagmythras, é aqui que se fecha o mundo aberto até ao fim do Capítulo 5"
+          },
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Para o mundo aberto, este é o verdadeiro ponto sem retorno: acaba aqui o que tens pendente.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Fuga",
+              "texto": "Usa as estruturas do cais como cobertura e segue para mar aberto; cuidado com o helicóptero e os barcos debaixo das pontes.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            },
+            {
+              "title": "gamertagmythras — Chapter 5 walkthrough",
+              "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 27
+        },
+        {
+          "id": "starting-from-zero",
+          "nome": "Starting From Zero",
+          "capitulo": 4,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Sucata → Aqua Stadium → bar Açai Dreams",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Recupera o saco com o disco e a estátua; no penthouse, segue o Dardan até ao quarto para fechar o capítulo.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Troféu Top Of The World, Ma",
+          "desbloqueia": [
+            "Capítulo 5 (Bird in the Hand começa logo)"
+          ],
+          "fontes": [
+            {
+              "title": "FinalBoss — GTA 6 Chapter 4 walkthrough",
+              "url": "https://finalboss.io/gta-6-chapter-4-walkthrough"
+            },
+            {
+              "title": "GTA BOOM — Starting From Zero",
+              "url": "https://www.gtaboom.com/gta-6-starting-from-zero-walkthrough-38a4"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 28
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "titulo": "Top of the World, Ma",
+      "notas": [
+        "Dicas escritas por palavras próprias a partir dos guias indicados; sem spoilers da decisão final.",
+        "Nada no Capítulo 5 se perde para sempre: depois dos créditos voltas ao mundo aberto.",
+        "As fontes não concordam no ponto sem retorno: a VGC aponta The End of the Road, outras Protective Custody (Proceed) ou Sunset no Capítulo 4."
+      ],
+      "missoes": [
+        {
+          "id": "bird-in-the-hand",
+          "nome": "Bird in the Hand",
+          "capitulo": 5,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Penthouse do Giorgio",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Reconhecimento",
+              "texto": "Mantém a vista em cada objeto que a equipa menciona até a conversa avançar.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Hangar",
+              "texto": "Com o lança-rockets, espera o alvo ficar vermelho antes de disparar contra os jatos.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "gamertagmythras — Chapter 5 walkthrough",
+              "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+            },
+            {
+              "title": "VGC — Chapter 5 mission list",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 1
+        },
+        {
+          "id": "taking-liberties",
+          "nome": "Taking Liberties",
+          "capitulo": 5,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Spa do piso do ginásio",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Cena curta: segue o Giorgio até ao escritório. Não há nada para falhar.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "gamertagmythras — Chapter 5 walkthrough",
+              "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 2
+        },
+        {
+          "id": "vc-baby",
+          "nome": "VC Baby",
+          "capitulo": 5,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Kat e Mattia no penthouse",
+          "antesDeComecar": {},
+          "escolhas": [
+            {
+              "escolha": "Ajudar ou recusar o Mattia",
+              "consequencia": "As duas levam ao mesmo sítio; segundo a PowerPyx, ajudar muda uma cena nos créditos"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Escolha",
+              "texto": "Se ajudares, a Lucia distrai o Dardan, tiras-lhe a chave e levas o Mattia ao hospital em menos de quatro minutos.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Condução",
+              "texto": "A polícia ainda procura o Jason: evita carros-patrulha.",
+              "tag": "evita-alerta"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "gamertagmythras — Chapter 5 walkthrough",
+              "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 3
+        },
+        {
+          "id": "doggie-bag",
+          "nome": "Doggie Bag",
+          "capitulo": 5,
+          "tipo": "historia",
+          "personagem": "Lucia",
+          "zona": "Vinny no penthouse → navio de cruzeiro",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Navio",
+              "texto": "O kit do Vinny traz munição não letal para derrubar guardas sem os matar.",
+              "tag": "evita-alerta"
+            },
+            {
+              "fase": "Rocco",
+              "texto": "Limpa os guardas mais próximos antes de pegar no Rocco: depois disso a polícia enche os conveses.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "gamertagmythras — Chapter 5 walkthrough",
+              "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 4
+        },
+        {
+          "id": "operation-savage-glory",
+          "nome": "Operation Savage Glory",
+          "capitulo": 5,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Vinny no penthouse (depois de Doggie Bag e VC Baby)",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Rede de carga",
+              "texto": "O Jason tem um lança-granadas nesta parte; passa para o lado direito da rede quando avisarem da torre e do comboio.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Carga",
+              "texto": "Afastar-te da carga muda o objetivo: fica perto dela.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Depois",
+              "texto": "Volta o mundo aberto: é a última janela para relação, dinheiro e atividades antes do final.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": "Troféu Snow Storm; garagens Pegassi Residences e NE 15th Street; segundo a PowerPyx, $50,000 e o regresso das armas e roupas",
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "gamertagmythras — Chapter 5 walkthrough",
+              "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 5
+        },
+        {
+          "id": "honest-abe",
+          "nome": "Honest Abe / Pay Abe's Fee",
+          "capitulo": 5,
+          "tipo": "tarefa",
+          "personagem": "Jason e Lucia",
+          "zona": "Escritório do Abe",
+          "antesDeComecar": {},
+          "escolhas": [],
+          "dicas": [
+            {
+              "fase": "Geral",
+              "texto": "Paga a taxa que o Abe pedir (a PowerPyx fala em $150,000).",
+              "tag": "geral"
+            },
+            {
+              "fase": "Dinheiro",
+              "texto": "Depois passa o dinheiro que queres guardar para a Family Savings: o que tiveres em mão quando o final começa perde-se.",
+              "tag": "perdivel"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "gamertagmythras — Chapter 5 walkthrough",
+              "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+            },
+            {
+              "title": "MetaForge — Chapter 5 missables e finais",
+              "url": "https://metaforge.app/gta-6/gta-6-chapter-5-missables-endings"
+            }
+          ],
+          "detalhe": "resumo",
+          "ordem": 6
+        },
+        {
+          "id": "protective-custody",
+          "nome": "Protective Custody",
+          "capitulo": 5,
+          "tipo": "historia",
+          "personagem": "Jason (Lucia na luta final)",
+          "zona": "Porta do Abe",
+          "antesDeComecar": {
+            "saveManual": true,
+            "semRetorno": "Escolher Proceed na porta do Abe",
+            "missables": [
+              "Dinheiro em mão (move-o para a Family Savings)"
+            ]
+          },
+          "escolhas": [
+            {
+              "escolha": "Proceed ou Postpone",
+              "consequencia": "Proceed arranca o final sem volta"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Faz um save manual num slot próprio: aqui fica decidida parte do final e a reta final dura cerca de uma hora sem gravar.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Porta",
+              "texto": "Postpone devolve-te ao mundo aberto com o marcador no mapa; Proceed não tem volta.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Luta",
+              "texto": "Leva colete e munições; no armazém, fica em cobertura virado para as portas e revista as bagageiras dos carros.",
+              "tag": "geral"
+            },
+            {
+              "fase": "Méndez",
+              "texto": "Dispara de um veículo: responde entre rajadas.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": null,
+          "desbloqueia": [],
+          "fontes": [
+            {
+              "title": "gamertagmythras — Chapter 5 walkthrough",
+              "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+            },
+            {
+              "title": "VGC — Chapter 5 mission list",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return"
+            },
+            {
+              "title": "MetaForge — Chapter 5 missables e finais",
+              "url": "https://metaforge.app/gta-6/gta-6-chapter-5-missables-endings"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 7
+        },
+        {
+          "id": "the-end-of-the-road",
+          "nome": "The End of the Road",
+          "capitulo": 5,
+          "tipo": "historia",
+          "personagem": "Jason e Lucia",
+          "zona": "Começa logo a seguir",
+          "antesDeComecar": {
+            "saveManual": true
+          },
+          "escolhas": [
+            {
+              "escolha": "Decisão final (sem spoilers)",
+              "consequencia": "Decide o final; o perfil criminal de todo o jogo também conta"
+            }
+          ],
+          "dicas": [
+            {
+              "fase": "Antes",
+              "texto": "Faz outro save só para esta missão: há uma escolha perto do fim que decide o final e não há repetição.",
+              "tag": "perdivel"
+            },
+            {
+              "fase": "Torre",
+              "texto": "Apanha colete e explosivos na mesa de armas antes de começar.",
+              "tag": "geral"
+            }
+          ],
+          "recompensa": "Troféu You Gotta Know When to Get Off; lista de cheats e checklist 100%",
+          "desbloqueia": [
+            "Mundo aberto depois dos créditos, antes do final"
+          ],
+          "fontes": [
+            {
+              "title": "gamertagmythras — Chapter 5 walkthrough",
+              "url": "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough"
+            },
+            {
+              "title": "VGC — Chapter 5 mission list",
+              "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return"
+            },
+            {
+              "title": "MetaForge — Chapter 5 missables e finais",
+              "url": "https://metaforge.app/gta-6/gta-6-chapter-5-missables-endings"
+            }
+          ],
+          "detalhe": "detalhado",
+          "ordem": 8
+        }
+      ]
+    }
+  ]
+}
