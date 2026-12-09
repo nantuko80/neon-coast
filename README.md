@@ -31,6 +31,6 @@ A chave anon é pública por natureza; os dados ficam protegidos pelas política
 - `gta6-missoes.json`, `roubos.json`, `cem.json` — dados
 - `sw.js`, `manifest.webmanifest`, `icons/` — PWA
 
-Quando alterares ficheiros, sobe a versão em `sw.js` (`neon-coast-v1` → `v2`) para os telemóveis apanharem a nova versão.
+Quando alterares ficheiros, sobe a versão em `sw.js` (`neon-coast-v2` → `v3`) para os telemóveis apanharem a nova versão.
 
 Posições no mapa são aproximadas e podem ser ajustadas no modo de edição (lápis).
